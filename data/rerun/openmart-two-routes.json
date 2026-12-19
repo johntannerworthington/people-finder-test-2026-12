@@ -1,0 +1,31 @@
+{
+ "search": "owners",
+ "companies": 620,
+ "how_the_companies_were_picked": "at random",
+ "people_returned_by_its_own_api": 788,
+ "emails_returned_by_its_own_api": 644,
+ "reached_on_its_own_api": 397,
+ "reached_through_clay": 413,
+ "percent_on_its_own_api": 64.0,
+ "percent_through_clay": 66.6,
+ "only_on_its_own_api": 36,
+ "only_through_clay": 52,
+ "chance_gap_is_luck": 0.109,
+ "by_group": {
+  "Large": {
+   "companies": 121,
+   "reached_on_its_own_api": 88,
+   "reached_through_clay": 93
+  },
+  "Local": {
+   "companies": 242,
+   "reached_on_its_own_api": 130,
+   "reached_through_clay": 129
+  },
+  "Nationwide": {
+   "companies": 257,
+   "reached_on_its_own_api": 179,
+   "reached_through_clay": 191
+  }
+ }
+}

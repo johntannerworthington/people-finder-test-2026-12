@@ -1,0 +1,7 @@
+tool,emails returned,emails we found on the website,percent,companies with a working email we found on the website,percent of 1000,chance the gap to the first tool is luck
+ListMiner,1363,1359,99.7,586,58.6,
+Hunter,3029,1644,54.3,576,57.6,0.645
+Openmart,905,402,44.4,400,40.0,0.0
+QuickEnrich,707,237,33.5,231,23.1,0.0
+Icypeas,898,274,30.5,230,23.0,0.0
+LocalPipe,196,166,84.7,164,16.4,0.0

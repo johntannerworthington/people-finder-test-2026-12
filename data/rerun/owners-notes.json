@@ -1,0 +1,13 @@
+{
+ "openmart_route": "Clay",
+ "openmart_companies_searched": 1000,
+ "lookups_never_answered": {},
+ "lookups_answered_late": {
+  "Forager": {
+   "lookups": 7,
+   "with_an_email": 2,
+   "answered_on": "2026-12-19",
+   "companies_gained": 2
+  }
+ }
+}

@@ -1,0 +1,6110 @@
+{
+ "about": {
+  "what": "Results of the people finder test, for the results page. Every number on the page should come from this file.",
+  "tested_on": "December 18 and 19, 2026",
+  "prices_read_on": "2026-12-19",
+  "built_by": "code/rerun/site_data.py from data/rerun/*.csv",
+  "we_make": "ListMiner",
+  "say_wherever_a_ranking_is_shown": "We make ListMiner, one of the tools ranked here.",
+  "tools_with_a_score": 27,
+  "tools_searched_but_without_an_email_score": 2,
+  "tools_in_all": 29,
+  "companies": 1000,
+  "companies_by_group": {
+   "Local businesses": 400,
+   "Nationwide companies in six industries": 396,
+   "Companies over 1,000 staff": 204
+  },
+  "companies_in_the_sales_and_marketing_search": 400,
+  "coverage_means": "The percent of companies where the tool named a right person (works there now, in a job we asked for) and itself gave an email for that person that works.",
+  "cost_means": "What the search would cost at the tool’s own list price, on the cheapest plan (or plan plus top-up) you can buy without talking to sales that covers that many companies in one month, at full price even when credits are left over. null means there is no such plan or its price is not published: show it as \"Not listed\".",
+  "tied_means": "Two tools are tied when a paired test on the same companies cannot separate them at the usual 5% level (chance_gap_is_luck is 0.05 or more)."
+ },
+ "rankings": {
+  "owners": {
+   "title": "Owners and top executives",
+   "companies": 1000,
+   "job_titles": "such as Owner, CEO and President",
+   "rows": [
+    {
+     "tool": "ListMiner",
+     "website": "https://listminer.com/",
+     "our_product": true,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 667,
+     "coverage_percent": 66.7,
+     "emails_that_bounce_percent": 1.1,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 31.96,
+     "plan_for_1000_companies": "Pay per result, no plan",
+     "cost_for_100000_companies_usd": 3196.0,
+     "plan_for_100000_companies": "Pay per result, no plan",
+     "cost_is_approximate": false,
+     "what_is_billed": "$0.02 per person with an email, $0.01 per generic inbox",
+     "pricing_page": "https://listminer.com/",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 47.92,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 47.92,
+     "rank": 1,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Openmart",
+     "website": "https://www.openmart.com/pricing",
+     "our_product": false,
+     "footnote": 2,
+     "companies_searched": 1000,
+     "companies_reached": 664,
+     "coverage_percent": 66.4,
+     "emails_that_bounce_percent": 0.6,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 149.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "names free, 3 credits per owner email",
+     "pricing_page": "https://www.openmart.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 224.4,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 2,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Surfe",
+     "website": "https://www.surfe.com/pricing",
+     "our_product": false,
+     "footnote": 3,
+     "companies_searched": 1000,
+     "companies_reached": 554,
+     "coverage_percent": 55.4,
+     "emails_that_bounce_percent": 2.2,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 84.0,
+     "plan_for_1000_companies": "Essential plus one-off credit packs",
+     "cost_for_100000_companies_usd": 4555.0,
+     "plan_for_100000_companies": "Pro plus one-off credit packs",
+     "cost_is_approximate": true,
+     "what_is_billed": "search included; 1 credit per work email found; 150 emails in Essential, 1,000 in Pro; 500-credit packs at 28.13 euros",
+     "pricing_page": "https://www.surfe.com/pricing",
+     "cost_note": "Packs are priced in euros; converted at Surfe’s own dollar-to-euro plan ratio",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 151.62,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 82.22,
+     "rank": 3,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Fiber AI",
+     "website": "https://www.fiber.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 550,
+     "coverage_percent": 55.0,
+     "emails_that_bounce_percent": 0.5,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 300.0,
+     "plan_for_1000_companies": "Prospector",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 2 per work email found",
+     "pricing_page": "https://www.fiber.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 545.45,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 4,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Descovo",
+     "website": "https://descovo.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 546,
+     "coverage_percent": 54.6,
+     "emails_that_bounce_percent": 0.4,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 4458.0,
+     "plan_for_100000_companies": "Growth plus top-up",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 2 per work email found; top-ups $19 per 1,000",
+     "pricing_page": "https://descovo.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 181.32,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 81.65,
+     "rank": 5,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Apollo",
+     "website": "https://www.apollo.io/pricing",
+     "our_product": false,
+     "footnote": 1,
+     "companies_searched": 932,
+     "companies_reached": 498,
+     "coverage_percent": 53.4,
+     "emails_that_bounce_percent": 5.8,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 65.0,
+     "plan_for_1000_companies": "Basic, 1 seat",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "search free, 1 credit per email",
+     "pricing_page": "https://www.apollo.io/pricing",
+     "cost_note": "Plan prices are not in the page text we could read; taken from a November 2026 review quoting the page",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 121.65,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 6,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Clay people search",
+     "website": "https://www.clay.com/pricing",
+     "our_product": false,
+     "footnote": 4,
+     "companies_searched": 1000,
+     "companies_reached": 534,
+     "coverage_percent": 53.4,
+     "emails_that_bounce_percent": 1.2,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 185.0,
+     "plan_for_1000_companies": "Launch: 15K actions, 2.5K data credits",
+     "cost_for_100000_companies_usd": 9664.0,
+     "plan_for_100000_companies": "Launch: 100K actions, 50K data credits plus top-ups",
+     "cost_is_approximate": true,
+     "what_is_billed": "search costs nothing; each email found is 2 data credits and 1 action on Clay’s own Findymail account; monthly billing",
+     "pricing_page": "https://www.clay.com/pricing",
+     "cost_note": "Our run used our own Findymail key; this is what a customer paying in Clay credits would pay. Above 50,000 data credits a month the rest is priced as top-ups at Clay’s 30% premium",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 346.44,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 180.97,
+     "rank": 7,
+     "same_coverage_as_row_above": true
+    },
+    {
+     "tool": "Lusha",
+     "website": "https://www.lusha.com/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 504,
+     "coverage_percent": 50.4,
+     "emails_that_bounce_percent": 5.7,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 272.4,
+     "plan_for_1000_companies": "Pro, 2,400 credits",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per API search call, 1 per email; monthly billing",
+     "pricing_page": "https://www.lusha.com/pricing/",
+     "cost_note": "Entry prices are on Lusha’s page; the credit-slider steps are from December 2026 guides that list the slider",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 540.48,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 8,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Wiza",
+     "website": "https://wiza.co/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 490,
+     "coverage_percent": 49.0,
+     "emails_that_bounce_percent": 1.2,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Email plan plus extra emails",
+     "cost_for_100000_companies_usd": 7494.0,
+     "plan_for_100000_companies": "Email plan plus extra emails",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per valid email; monthly plans, $0.15 per extra email",
+     "pricing_page": "https://wiza.co/pricing",
+     "cost_note": "This is the web app. API access is on the Team plan, priced by sales. The yearly “unlimited” plan is capped at 2,500 exports a month",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 202.04,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 152.94,
+     "rank": 9,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Leadsforge",
+     "website": "https://www.leadsforge.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 487,
+     "coverage_percent": 48.7,
+     "emails_that_bounce_percent": 20.3,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Essential",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "The price above 2,000 credits is on a slider we could not read",
+     "cost_is_approximate": false,
+     "what_is_billed": "search free, 1 credit per email",
+     "pricing_page": "https://www.getleadsforge.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 100.62,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 10,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Data Legion",
+     "website": "https://www.datalegion.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 479,
+     "coverage_percent": 47.9,
+     "emails_that_bounce_percent": 16.5,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 49.8,
+     "plan_for_1000_companies": "Prepaid credits, no plan",
+     "cost_for_100000_companies_usd": 4980.0,
+     "plan_for_100000_companies": "Prepaid credits, no plan",
+     "cost_is_approximate": false,
+     "what_is_billed": "$0.01 per person returned, $0.05 per record with contact data",
+     "pricing_page": "https://www.datalegion.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 103.97,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 103.97,
+     "rank": 11,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "ContactOut",
+     "website": "https://contactout.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 476,
+     "coverage_percent": 47.6,
+     "emails_that_bounce_percent": 21.0,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": null,
+     "plan_for_1000_companies": "API price is by sales only",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "API price is by sales only",
+     "cost_is_approximate": false,
+     "what_is_billed": "",
+     "pricing_page": "https://contactout.com/pricing",
+     "cost_note": "Its self-serve “unlimited” plans are capped at 2,000 email credits a month",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": null,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 12,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Findymail",
+     "website": "https://www.findymail.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 453,
+     "coverage_percent": 45.3,
+     "emails_that_bounce_percent": 0.7,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 999.0,
+     "plan_for_100000_companies": "Scale",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 finder credit per email found; search price not published",
+     "pricing_page": "https://www.findymail.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 218.54,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 22.05,
+     "rank": 13,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "QuickEnrich",
+     "website": "https://quickenrich.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 448,
+     "coverage_percent": 44.8,
+     "emails_that_bounce_percent": 0.4,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 29.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 99.0,
+     "plan_for_100000_companies": "Growth",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per contact with an email",
+     "pricing_page": "https://quickenrich.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 64.73,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 2.21,
+     "rank": 14,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "AI Ark",
+     "website": "https://ai-ark.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 411,
+     "coverage_percent": 41.1,
+     "emails_that_bounce_percent": 8.0,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 219.0,
+     "plan_for_1000_companies": "Builder",
+     "cost_for_100000_companies_usd": 1249.0,
+     "plan_for_100000_companies": "Scale",
+     "cost_is_approximate": true,
+     "what_is_billed": "Builder is the cheapest plan with API access; credits per record assumed 1 per person and 1 per email",
+     "pricing_page": "https://ai-ark.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 532.85,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 30.39,
+     "rank": 15,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Dropleads",
+     "website": "https://www.dropleads.io/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 403,
+     "coverage_percent": 40.3,
+     "emails_that_bounce_percent": 22.7,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 29.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "0.2 credit per person returned, 1 per email found",
+     "pricing_page": "https://www.dropleads.io/",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 71.96,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 16,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "LeadMagic",
+     "website": "https://leadmagic.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 402,
+     "coverage_percent": 40.2,
+     "emails_that_bounce_percent": 1.9,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Essential",
+     "cost_for_100000_companies_usd": 499.0,
+     "plan_for_100000_companies": "Professional (search not metered)",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 1 per email found (5 when found from the profile link); search is not metered on Professional",
+     "pricing_page": "https://leadmagic.io/docs/v1/credits",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 246.27,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 12.41,
+     "rank": 17,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Icypeas",
+     "website": "https://www.icypeas.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 399,
+     "coverage_percent": 39.9,
+     "emails_that_bounce_percent": 0.5,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 19.0,
+     "plan_for_1000_companies": "Basic",
+     "cost_for_100000_companies_usd": 445.0,
+     "plan_for_100000_companies": "Hypergrowth 50k",
+     "cost_is_approximate": false,
+     "what_is_billed": "0.02 credit per person returned, 1 per email found",
+     "pricing_page": "https://www.icypeas.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 47.62,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 11.15,
+     "rank": 18,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Prospeo",
+     "website": "https://prospeo.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 398,
+     "coverage_percent": 39.8,
+     "emails_that_bounce_percent": 1.0,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "search free, 1 credit per email found",
+     "pricing_page": "https://prospeo.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 123.12,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 19,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Blitz",
+     "website": "https://blitz-api.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 395,
+     "coverage_percent": 39.5,
+     "emails_that_bounce_percent": 3.7,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Start",
+     "cost_for_100000_companies_usd": 99.0,
+     "plan_for_100000_companies": "Start",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price; fair use of 200,000 records a month",
+     "pricing_page": "https://blitz-api.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 250.63,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 2.51,
+     "rank": 20,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Hunter",
+     "website": "https://hunter.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 368,
+     "coverage_percent": 36.8,
+     "emails_that_bounce_percent": 9.4,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per email found",
+     "pricing_page": "https://hunter.io/pricing",
+     "cost_note": "Hunter bills a domain search per 10 emails returned, so this may overstate it",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 133.15,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 21,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "GetLeads",
+     "website": "https://www.getleads.io/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 336,
+     "coverage_percent": 33.6,
+     "emails_that_bounce_percent": 21.9,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 497.0,
+     "plan_for_1000_companies": "Unlimited",
+     "cost_for_100000_companies_usd": 497.0,
+     "plan_for_100000_companies": "Unlimited",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price",
+     "pricing_page": "https://www.getleads.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 1479.17,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 14.79,
+     "rank": 22,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Forager",
+     "website": "https://forager.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 322,
+     "coverage_percent": 32.2,
+     "emails_that_bounce_percent": 0.6,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 50.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per person search or enrichment, 5 per email found",
+     "pricing_page": "https://forager.ai/pricing",
+     "cost_note": "Searched through Clay, so the search count is taken as one per person looked up",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 155.28,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 23,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Crawl4AI",
+     "website": "https://treg.to",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 322,
+     "coverage_percent": 32.2,
+     "emails_that_bounce_percent": 14.8,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 10.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 294.0,
+     "plan_for_100000_companies": "Builder plus top-up",
+     "cost_is_approximate": true,
+     "what_is_billed": "$0.001 per credit; credits are what the run was charged, about 3 per company",
+     "pricing_page": "https://crawl4ai.com/pricing",
+     "cost_note": "Credits per company are worked back from what the run cost",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 31.06,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 9.13,
+     "rank": 24,
+     "same_coverage_as_row_above": true
+    },
+    {
+     "tool": "LocalPipe",
+     "website": "https://localpipe.io/",
+     "our_product": false,
+     "footnote": 5,
+     "companies_searched": 1000,
+     "companies_reached": 293,
+     "coverage_percent": 29.3,
+     "emails_that_bounce_percent": 0.3,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 97.0,
+     "plan_for_1000_companies": "Growth",
+     "cost_for_100000_companies_usd": 7534.0,
+     "plan_for_100000_companies": "Usage-Based ($97 a month plus usage)",
+     "cost_is_approximate": true,
+     "what_is_billed": "names free, 2 credits per owner email found, 1 per business email",
+     "pricing_page": "https://localpipe.io/pricing",
+     "cost_note": "One search per job title, so the same person is often found more than once",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 331.06,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 257.13,
+     "rank": 25,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "LeadOcean",
+     "website": "https://leadocean.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 276,
+     "coverage_percent": 27.6,
+     "emails_that_bounce_percent": 14.8,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 97.0,
+     "plan_for_1000_companies": "Solo",
+     "cost_for_100000_companies_usd": 497.0,
+     "plan_for_100000_companies": "Agency",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price; 50,000 enrichments a week on Solo",
+     "pricing_page": "https://leadocean.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 351.45,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 18.01,
+     "rank": 26,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "CompanyEnrich",
+     "website": "https://companyenrich.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 1000,
+     "companies_reached": 270,
+     "coverage_percent": 27.0,
+     "emails_that_bounce_percent": 0.7,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 149.0,
+     "plan_for_1000_companies": "Pro",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "2 credits per person returned, 10 per email found",
+     "pricing_page": "https://companyenrich.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 551.85,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 27,
+     "same_coverage_as_row_above": false
+    }
+   ]
+  },
+  "sales": {
+   "title": "Sales and marketing leaders",
+   "companies": 400,
+   "job_titles": "such as VP of Sales, Director of Marketing and Chief Revenue Officer",
+   "who": "400 companies with more than 50 staff, 100 from each size band",
+   "not_in_this_search": [],
+   "rows": [
+    {
+     "tool": "Lusha",
+     "website": "https://www.lusha.com/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 258,
+     "coverage_percent": 64.5,
+     "emails_that_bounce_percent": 10.8,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 294.9,
+     "plan_for_1000_companies": "Pro, 2,600 credits",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per API search call, 1 per email; monthly billing",
+     "pricing_page": "https://www.lusha.com/pricing/",
+     "cost_note": "Entry prices are on Lusha’s page; the credit-slider steps are from December 2026 guides that list the slider",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 457.21,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 1,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "ListMiner",
+     "website": "https://listminer.com/",
+     "our_product": true,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 251,
+     "coverage_percent": 62.8,
+     "emails_that_bounce_percent": 1.7,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 31.98,
+     "plan_for_1000_companies": "Pay per result, no plan",
+     "cost_for_100000_companies_usd": 3197.5,
+     "plan_for_100000_companies": "Pay per result, no plan",
+     "cost_is_approximate": false,
+     "what_is_billed": "$0.02 per person with an email, $0.01 per generic inbox",
+     "pricing_page": "https://listminer.com/",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 50.96,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 50.96,
+     "rank": 2,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Fiber AI",
+     "website": "https://www.fiber.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 251,
+     "coverage_percent": 62.8,
+     "emails_that_bounce_percent": 0.4,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 300.0,
+     "plan_for_1000_companies": "Prospector",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 2 per work email found",
+     "pricing_page": "https://www.fiber.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 478.09,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 3,
+     "same_coverage_as_row_above": true
+    },
+    {
+     "tool": "Descovo",
+     "website": "https://descovo.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 249,
+     "coverage_percent": 62.3,
+     "emails_that_bounce_percent": 0.8,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 5522.0,
+     "plan_for_100000_companies": "Growth plus top-up",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 2 per work email found; top-ups $19 per 1,000",
+     "pricing_page": "https://descovo.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 159.04,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 88.71,
+     "rank": 4,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Surfe",
+     "website": "https://www.surfe.com/pricing",
+     "our_product": false,
+     "footnote": 3,
+     "companies_searched": 400,
+     "companies_reached": 223,
+     "coverage_percent": 55.8,
+     "emails_that_bounce_percent": 2.5,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 120.0,
+     "plan_for_1000_companies": "Essential plus one-off credit packs",
+     "cost_for_100000_companies_usd": 5051.0,
+     "plan_for_100000_companies": "Pro plus one-off credit packs",
+     "cost_is_approximate": true,
+     "what_is_billed": "search included; 1 credit per work email found; 150 emails in Essential, 1,000 in Pro; 500-credit packs at 28.13 euros",
+     "pricing_page": "https://www.surfe.com/pricing",
+     "cost_note": "Packs are priced in euros; converted at Surfe’s own dollar-to-euro plan ratio",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 215.25,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 90.6,
+     "rank": 5,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Clay people search",
+     "website": "https://www.clay.com/pricing",
+     "our_product": false,
+     "footnote": 4,
+     "companies_searched": 400,
+     "companies_reached": 210,
+     "coverage_percent": 52.5,
+     "emails_that_bounce_percent": 1.6,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 185.0,
+     "plan_for_1000_companies": "Launch: 15K actions, 2.5K data credits",
+     "cost_for_100000_companies_usd": 9874.0,
+     "plan_for_100000_companies": "Launch: 100K actions, 50K data credits plus top-ups",
+     "cost_is_approximate": true,
+     "what_is_billed": "search costs nothing; each email found is 2 data credits and 1 action on Clay’s own Findymail account; monthly billing",
+     "pricing_page": "https://www.clay.com/pricing",
+     "cost_note": "Our run used our own Findymail key; this is what a customer paying in Clay credits would pay. Above 50,000 data credits a month the rest is priced as top-ups at Clay’s 30% premium",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 352.38,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 188.08,
+     "rank": 6,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Data Legion",
+     "website": "https://www.datalegion.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 210,
+     "coverage_percent": 52.5,
+     "emails_that_bounce_percent": 26.1,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 54.4,
+     "plan_for_1000_companies": "Prepaid credits, no plan",
+     "cost_for_100000_companies_usd": 5440.0,
+     "plan_for_100000_companies": "Prepaid credits, no plan",
+     "cost_is_approximate": false,
+     "what_is_billed": "$0.01 per person returned, $0.05 per record with contact data",
+     "pricing_page": "https://www.datalegion.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 103.62,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 103.62,
+     "rank": 7,
+     "same_coverage_as_row_above": true
+    },
+    {
+     "tool": "Apollo",
+     "website": "https://www.apollo.io/pricing",
+     "our_product": false,
+     "footnote": 1,
+     "companies_searched": 332,
+     "companies_reached": 171,
+     "coverage_percent": 51.5,
+     "emails_that_bounce_percent": 9.4,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 65.0,
+     "plan_for_1000_companies": "Basic, 1 seat",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "search free, 1 credit per email",
+     "pricing_page": "https://www.apollo.io/pricing",
+     "cost_note": "Plan prices are not in the page text we could read; taken from a November 2026 review quoting the page",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 126.2,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 8,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Leadsforge",
+     "website": "https://www.leadsforge.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 200,
+     "coverage_percent": 50.0,
+     "emails_that_bounce_percent": 22.8,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Essential",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "The price above 2,000 credits is on a slider we could not read",
+     "cost_is_approximate": false,
+     "what_is_billed": "search free, 1 credit per email",
+     "pricing_page": "https://www.getleadsforge.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 98.0,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 9,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "ContactOut",
+     "website": "https://contactout.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 199,
+     "coverage_percent": 49.8,
+     "emails_that_bounce_percent": 20.4,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": null,
+     "plan_for_1000_companies": "API price is by sales only",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "API price is by sales only",
+     "cost_is_approximate": false,
+     "what_is_billed": "",
+     "pricing_page": "https://contactout.com/pricing",
+     "cost_note": "Its self-serve “unlimited” plans are capped at 2,000 email credits a month",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": null,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 10,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "AI Ark",
+     "website": "https://ai-ark.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 194,
+     "coverage_percent": 48.5,
+     "emails_that_bounce_percent": 13.8,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 219.0,
+     "plan_for_1000_companies": "Builder",
+     "cost_for_100000_companies_usd": 1249.0,
+     "plan_for_100000_companies": "Scale",
+     "cost_is_approximate": true,
+     "what_is_billed": "Builder is the cheapest plan with API access; credits per record assumed 1 per person and 1 per email",
+     "pricing_page": "https://ai-ark.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 451.55,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 25.75,
+     "rank": 11,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "QuickEnrich",
+     "website": "https://quickenrich.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 187,
+     "coverage_percent": 46.8,
+     "emails_that_bounce_percent": 1.0,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 29.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 99.0,
+     "plan_for_100000_companies": "Growth",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per contact with an email",
+     "pricing_page": "https://quickenrich.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 62.03,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 2.12,
+     "rank": 12,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Prospeo",
+     "website": "https://prospeo.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 185,
+     "coverage_percent": 46.3,
+     "emails_that_bounce_percent": 1.0,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "search free, 1 credit per email found",
+     "pricing_page": "https://prospeo.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 105.95,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 13,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Blitz",
+     "website": "https://blitz-api.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 184,
+     "coverage_percent": 46.0,
+     "emails_that_bounce_percent": 5.2,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Start",
+     "cost_for_100000_companies_usd": 99.0,
+     "plan_for_100000_companies": "Start",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price; fair use of 200,000 records a month",
+     "pricing_page": "https://blitz-api.ai/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 215.22,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 2.15,
+     "rank": 14,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Wiza",
+     "website": "https://wiza.co/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 183,
+     "coverage_percent": 45.8,
+     "emails_that_bounce_percent": 0.0,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Email plan plus extra emails",
+     "cost_for_100000_companies_usd": 6886.5,
+     "plan_for_100000_companies": "Email plan plus extra emails",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per valid email; monthly plans, $0.15 per extra email",
+     "pricing_page": "https://wiza.co/pricing",
+     "cost_note": "This is the web app. API access is on the Team plan, priced by sales. The yearly “unlimited” plan is capped at 2,500 exports a month",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 216.39,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 150.52,
+     "rank": 15,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Hunter",
+     "website": "https://hunter.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 170,
+     "coverage_percent": 42.5,
+     "emails_that_bounce_percent": 12.1,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 49.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per email found",
+     "pricing_page": "https://hunter.io/pricing",
+     "cost_note": "Hunter bills a domain search per 10 emails returned, so this may overstate it",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 115.29,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 16,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Findymail",
+     "website": "https://www.findymail.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 165,
+     "coverage_percent": 41.3,
+     "emails_that_bounce_percent": 1.2,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 999.0,
+     "plan_for_100000_companies": "Scale",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 finder credit per email found; search price not published",
+     "pricing_page": "https://www.findymail.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 240.0,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 24.22,
+     "rank": 17,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Openmart",
+     "website": "https://www.openmart.com/pricing",
+     "our_product": false,
+     "footnote": 2,
+     "companies_searched": 400,
+     "companies_reached": 160,
+     "coverage_percent": 40.0,
+     "emails_that_bounce_percent": 0.8,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 149.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "names free, 3 credits per owner email",
+     "pricing_page": "https://www.openmart.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 372.5,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 18,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "LeadMagic",
+     "website": "https://leadmagic.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 158,
+     "coverage_percent": 39.5,
+     "emails_that_bounce_percent": 2.3,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 99.0,
+     "plan_for_1000_companies": "Essential",
+     "cost_for_100000_companies_usd": 499.0,
+     "plan_for_100000_companies": "Professional (search not metered)",
+     "cost_is_approximate": false,
+     "what_is_billed": "1 credit per person returned, 1 per email found (5 when found from the profile link); search is not metered on Professional",
+     "pricing_page": "https://leadmagic.io/docs/v1/credits",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 250.63,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 12.63,
+     "rank": 19,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Crawl4AI",
+     "website": "https://treg.to",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 157,
+     "coverage_percent": 39.3,
+     "emails_that_bounce_percent": 13.9,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 10.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 375.0,
+     "plan_for_100000_companies": "Builder plus top-up",
+     "cost_is_approximate": true,
+     "what_is_billed": "$0.001 per credit; credits are what the run was charged, about 3 per company",
+     "pricing_page": "https://crawl4ai.com/pricing",
+     "cost_note": "Credits per company are worked back from what the run cost",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 25.48,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 9.55,
+     "rank": 20,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Dropleads",
+     "website": "https://www.dropleads.io/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 152,
+     "coverage_percent": 38.0,
+     "emails_that_bounce_percent": 21.2,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 29.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "0.2 credit per person returned, 1 per email found",
+     "pricing_page": "https://www.dropleads.io/",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 76.32,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 21,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Forager",
+     "website": "https://forager.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 143,
+     "coverage_percent": 35.8,
+     "emails_that_bounce_percent": 1.4,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 50.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": true,
+     "what_is_billed": "1 credit per person search or enrichment, 5 per email found",
+     "pricing_page": "https://forager.ai/pricing",
+     "cost_note": "Searched through Clay, so the search count is taken as one per person looked up",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 139.86,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 22,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "Icypeas",
+     "website": "https://www.icypeas.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 136,
+     "coverage_percent": 34.0,
+     "emails_that_bounce_percent": 2.8,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 19.0,
+     "plan_for_1000_companies": "Basic",
+     "cost_for_100000_companies_usd": 445.0,
+     "plan_for_100000_companies": "Hypergrowth 50k",
+     "cost_is_approximate": false,
+     "what_is_billed": "0.02 credit per person returned, 1 per email found",
+     "pricing_page": "https://www.icypeas.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 55.88,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 13.09,
+     "rank": 23,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "GetLeads",
+     "website": "https://www.getleads.io/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 133,
+     "coverage_percent": 33.3,
+     "emails_that_bounce_percent": 22.4,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 497.0,
+     "plan_for_1000_companies": "Unlimited",
+     "cost_for_100000_companies_usd": 497.0,
+     "plan_for_100000_companies": "Unlimited",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price",
+     "pricing_page": "https://www.getleads.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 1494.74,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 14.95,
+     "rank": 24,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "CompanyEnrich",
+     "website": "https://companyenrich.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 128,
+     "coverage_percent": 32.0,
+     "emails_that_bounce_percent": 5.2,
+     "bounce_band": "3% to 10%",
+     "cost_for_1000_companies_usd": 149.0,
+     "plan_for_1000_companies": "Pro",
+     "cost_for_100000_companies_usd": null,
+     "plan_for_100000_companies": "No self-serve plan is big enough",
+     "cost_is_approximate": false,
+     "what_is_billed": "2 credits per person returned, 10 per email found",
+     "pricing_page": "https://companyenrich.com/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 465.62,
+     "cost_per_1000_companies_reached_when_running_100000_usd": null,
+     "rank": 25,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "LeadOcean",
+     "website": "https://leadocean.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "companies_searched": 400,
+     "companies_reached": 127,
+     "coverage_percent": 31.8,
+     "emails_that_bounce_percent": 14.3,
+     "bounce_band": "10% or more",
+     "cost_for_1000_companies_usd": 97.0,
+     "plan_for_1000_companies": "Solo",
+     "cost_for_100000_companies_usd": 497.0,
+     "plan_for_100000_companies": "Agency",
+     "cost_is_approximate": false,
+     "what_is_billed": "flat price; 50,000 enrichments a week on Solo",
+     "pricing_page": "https://leadocean.io/pricing",
+     "cost_note": "",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 305.51,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 15.65,
+     "rank": 26,
+     "same_coverage_as_row_above": false
+    },
+    {
+     "tool": "LocalPipe",
+     "website": "https://localpipe.io/",
+     "our_product": false,
+     "footnote": 5,
+     "companies_searched": 400,
+     "companies_reached": 11,
+     "coverage_percent": 2.8,
+     "emails_that_bounce_percent": 0.0,
+     "bounce_band": "under 3%",
+     "cost_for_1000_companies_usd": 57.0,
+     "plan_for_1000_companies": "Starter",
+     "cost_for_100000_companies_usd": 931.0,
+     "plan_for_100000_companies": "Usage-Based ($97 a month plus usage)",
+     "cost_is_approximate": true,
+     "what_is_billed": "names free, 2 credits per owner email found, 1 per business email",
+     "pricing_page": "https://localpipe.io/pricing",
+     "cost_note": "One search per job title, so the same person is often found more than once",
+     "price_read_on": "2026-12-19",
+     "cost_per_1000_companies_reached_when_running_1000_usd": 2072.73,
+     "cost_per_1000_companies_reached_when_running_100000_usd": 338.55,
+     "rank": 27,
+     "same_coverage_as_row_above": false
+    }
+   ]
+  },
+  "combined": {
+   "title": "All combined",
+   "how": "The average of a tool’s two coverage percentages, so each search counts the same. Only tools in both searches. Cost is the average of the two searches’ costs.",
+   "rows": [
+    {
+     "tool": "ListMiner",
+     "website": "https://listminer.com/",
+     "our_product": true,
+     "footnote": null,
+     "coverage_percent": 64.7,
+     "owners_coverage_percent": 66.7,
+     "sales_coverage_percent": 62.8,
+     "cost_for_1000_companies_usd": 31.97,
+     "cost_for_100000_companies_usd": 3196.75,
+     "cost_is_approximate": false,
+     "rank": 1,
+     "chance_gap_to_first_is_luck": null,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Fiber AI",
+     "website": "https://www.fiber.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 58.9,
+     "owners_coverage_percent": 55.0,
+     "sales_coverage_percent": 62.8,
+     "cost_for_1000_companies_usd": 300.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 2,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Descovo",
+     "website": "https://descovo.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 58.4,
+     "owners_coverage_percent": 54.6,
+     "sales_coverage_percent": 62.3,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 4990.0,
+     "cost_is_approximate": false,
+     "rank": 3,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Lusha",
+     "website": "https://www.lusha.com/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 57.5,
+     "owners_coverage_percent": 50.4,
+     "sales_coverage_percent": 64.5,
+     "cost_for_1000_companies_usd": 283.65,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "rank": 4,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Surfe",
+     "website": "https://www.surfe.com/pricing",
+     "our_product": false,
+     "footnote": 3,
+     "coverage_percent": 55.6,
+     "owners_coverage_percent": 55.4,
+     "sales_coverage_percent": 55.8,
+     "cost_for_1000_companies_usd": 102.0,
+     "cost_for_100000_companies_usd": 4803.0,
+     "cost_is_approximate": true,
+     "rank": 5,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Openmart",
+     "website": "https://www.openmart.com/pricing",
+     "our_product": false,
+     "footnote": 2,
+     "coverage_percent": 53.2,
+     "owners_coverage_percent": 66.4,
+     "sales_coverage_percent": 40.0,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 6,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Clay people search",
+     "website": "https://www.clay.com/pricing",
+     "our_product": false,
+     "footnote": 4,
+     "coverage_percent": 53.0,
+     "owners_coverage_percent": 53.4,
+     "sales_coverage_percent": 52.5,
+     "cost_for_1000_companies_usd": 185.0,
+     "cost_for_100000_companies_usd": 9769.0,
+     "cost_is_approximate": true,
+     "rank": 7,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Apollo",
+     "website": "https://www.apollo.io/pricing",
+     "our_product": false,
+     "footnote": 1,
+     "coverage_percent": 52.5,
+     "owners_coverage_percent": 53.4,
+     "sales_coverage_percent": 51.5,
+     "cost_for_1000_companies_usd": 65.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "rank": 8,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Data Legion",
+     "website": "https://www.datalegion.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 50.2,
+     "owners_coverage_percent": 47.9,
+     "sales_coverage_percent": 52.5,
+     "cost_for_1000_companies_usd": 52.1,
+     "cost_for_100000_companies_usd": 5210.0,
+     "cost_is_approximate": false,
+     "rank": 9,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Leadsforge",
+     "website": "https://www.leadsforge.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 49.4,
+     "owners_coverage_percent": 48.7,
+     "sales_coverage_percent": 50.0,
+     "cost_for_1000_companies_usd": 49.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 10,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "ContactOut",
+     "website": "https://contactout.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 48.7,
+     "owners_coverage_percent": 47.6,
+     "sales_coverage_percent": 49.8,
+     "cost_for_1000_companies_usd": null,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 11,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Wiza",
+     "website": "https://wiza.co/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 47.4,
+     "owners_coverage_percent": 49.0,
+     "sales_coverage_percent": 45.8,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 7190.25,
+     "cost_is_approximate": true,
+     "rank": 12,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "QuickEnrich",
+     "website": "https://quickenrich.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 45.8,
+     "owners_coverage_percent": 44.8,
+     "sales_coverage_percent": 46.8,
+     "cost_for_1000_companies_usd": 29.0,
+     "cost_for_100000_companies_usd": 99.0,
+     "cost_is_approximate": false,
+     "rank": 13,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "AI Ark",
+     "website": "https://ai-ark.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 44.8,
+     "owners_coverage_percent": 41.1,
+     "sales_coverage_percent": 48.5,
+     "cost_for_1000_companies_usd": 219.0,
+     "cost_for_100000_companies_usd": 1249.0,
+     "cost_is_approximate": true,
+     "rank": 14,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Findymail",
+     "website": "https://www.findymail.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 43.3,
+     "owners_coverage_percent": 45.3,
+     "sales_coverage_percent": 41.3,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 999.0,
+     "cost_is_approximate": true,
+     "rank": 15,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Prospeo",
+     "website": "https://prospeo.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 43.0,
+     "owners_coverage_percent": 39.8,
+     "sales_coverage_percent": 46.3,
+     "cost_for_1000_companies_usd": 49.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 16,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Blitz",
+     "website": "https://blitz-api.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 42.8,
+     "owners_coverage_percent": 39.5,
+     "sales_coverage_percent": 46.0,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 99.0,
+     "cost_is_approximate": false,
+     "rank": 17,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "LeadMagic",
+     "website": "https://leadmagic.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 39.9,
+     "owners_coverage_percent": 40.2,
+     "sales_coverage_percent": 39.5,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 499.0,
+     "cost_is_approximate": false,
+     "rank": 18,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Hunter",
+     "website": "https://hunter.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 39.7,
+     "owners_coverage_percent": 36.8,
+     "sales_coverage_percent": 42.5,
+     "cost_for_1000_companies_usd": 49.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "rank": 19,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Dropleads",
+     "website": "https://www.dropleads.io/",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 39.2,
+     "owners_coverage_percent": 40.3,
+     "sales_coverage_percent": 38.0,
+     "cost_for_1000_companies_usd": 29.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 20,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Icypeas",
+     "website": "https://www.icypeas.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 37.0,
+     "owners_coverage_percent": 39.9,
+     "sales_coverage_percent": 34.0,
+     "cost_for_1000_companies_usd": 19.0,
+     "cost_for_100000_companies_usd": 445.0,
+     "cost_is_approximate": false,
+     "rank": 21,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Crawl4AI",
+     "website": "https://treg.to",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 35.7,
+     "owners_coverage_percent": 32.2,
+     "sales_coverage_percent": 39.3,
+     "cost_for_1000_companies_usd": 10.0,
+     "cost_for_100000_companies_usd": 334.5,
+     "cost_is_approximate": true,
+     "rank": 22,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "Forager",
+     "website": "https://forager.ai/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 34.0,
+     "owners_coverage_percent": 32.2,
+     "sales_coverage_percent": 35.8,
+     "cost_for_1000_companies_usd": 50.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "rank": 23,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "GetLeads",
+     "website": "https://www.getleads.io/pricing/",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 33.4,
+     "owners_coverage_percent": 33.6,
+     "sales_coverage_percent": 33.3,
+     "cost_for_1000_companies_usd": 497.0,
+     "cost_for_100000_companies_usd": 497.0,
+     "cost_is_approximate": false,
+     "rank": 24,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "LeadOcean",
+     "website": "https://leadocean.io/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 29.7,
+     "owners_coverage_percent": 27.6,
+     "sales_coverage_percent": 31.8,
+     "cost_for_1000_companies_usd": 97.0,
+     "cost_for_100000_companies_usd": 497.0,
+     "cost_is_approximate": false,
+     "rank": 25,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "CompanyEnrich",
+     "website": "https://companyenrich.com/pricing",
+     "our_product": false,
+     "footnote": null,
+     "coverage_percent": 29.5,
+     "owners_coverage_percent": 27.0,
+     "sales_coverage_percent": 32.0,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "rank": 26,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    },
+    {
+     "tool": "LocalPipe",
+     "website": "https://localpipe.io/",
+     "our_product": false,
+     "footnote": 5,
+     "coverage_percent": 16.0,
+     "owners_coverage_percent": 29.3,
+     "sales_coverage_percent": 2.8,
+     "cost_for_1000_companies_usd": 77.0,
+     "cost_for_100000_companies_usd": 4232.5,
+     "cost_is_approximate": true,
+     "rank": 27,
+     "chance_gap_to_first_is_luck": 0.0,
+     "tied_with_first": false
+    }
+   ]
+  }
+ },
+ "podiums": {
+  "owners": [
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "our_product": true,
+    "footnote": null,
+    "companies_searched": 1000,
+    "companies_reached": 667,
+    "coverage_percent": 66.7,
+    "emails_that_bounce_percent": 1.1,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 31.96,
+    "plan_for_1000_companies": "Pay per result, no plan",
+    "cost_for_100000_companies_usd": 3196.0,
+    "plan_for_100000_companies": "Pay per result, no plan",
+    "cost_is_approximate": false,
+    "what_is_billed": "$0.02 per person with an email, $0.01 per generic inbox",
+    "pricing_page": "https://listminer.com/",
+    "cost_note": "",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 47.92,
+    "cost_per_1000_companies_reached_when_running_100000_usd": 47.92,
+    "rank": 1,
+    "same_coverage_as_row_above": false
+   },
+   {
+    "tool": "Openmart",
+    "website": "https://www.openmart.com/pricing",
+    "our_product": false,
+    "footnote": 2,
+    "companies_searched": 1000,
+    "companies_reached": 664,
+    "coverage_percent": 66.4,
+    "emails_that_bounce_percent": 0.6,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 149.0,
+    "plan_for_1000_companies": "Starter",
+    "cost_for_100000_companies_usd": null,
+    "plan_for_100000_companies": "No self-serve plan is big enough",
+    "cost_is_approximate": false,
+    "what_is_billed": "names free, 3 credits per owner email",
+    "pricing_page": "https://www.openmart.com/pricing",
+    "cost_note": "",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 224.4,
+    "cost_per_1000_companies_reached_when_running_100000_usd": null,
+    "rank": 2,
+    "same_coverage_as_row_above": false
+   },
+   {
+    "tool": "Surfe",
+    "website": "https://www.surfe.com/pricing",
+    "our_product": false,
+    "footnote": 3,
+    "companies_searched": 1000,
+    "companies_reached": 554,
+    "coverage_percent": 55.4,
+    "emails_that_bounce_percent": 2.2,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 84.0,
+    "plan_for_1000_companies": "Essential plus one-off credit packs",
+    "cost_for_100000_companies_usd": 4555.0,
+    "plan_for_100000_companies": "Pro plus one-off credit packs",
+    "cost_is_approximate": true,
+    "what_is_billed": "search included; 1 credit per work email found; 150 emails in Essential, 1,000 in Pro; 500-credit packs at 28.13 euros",
+    "pricing_page": "https://www.surfe.com/pricing",
+    "cost_note": "Packs are priced in euros; converted at Surfe’s own dollar-to-euro plan ratio",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 151.62,
+    "cost_per_1000_companies_reached_when_running_100000_usd": 82.22,
+    "rank": 3,
+    "same_coverage_as_row_above": false
+   }
+  ],
+  "sales": [
+   {
+    "tool": "Lusha",
+    "website": "https://www.lusha.com/pricing/",
+    "our_product": false,
+    "footnote": null,
+    "companies_searched": 400,
+    "companies_reached": 258,
+    "coverage_percent": 64.5,
+    "emails_that_bounce_percent": 10.8,
+    "bounce_band": "10% or more",
+    "cost_for_1000_companies_usd": 294.9,
+    "plan_for_1000_companies": "Pro, 2,600 credits",
+    "cost_for_100000_companies_usd": null,
+    "plan_for_100000_companies": "No self-serve plan is big enough",
+    "cost_is_approximate": true,
+    "what_is_billed": "1 credit per API search call, 1 per email; monthly billing",
+    "pricing_page": "https://www.lusha.com/pricing/",
+    "cost_note": "Entry prices are on Lusha’s page; the credit-slider steps are from December 2026 guides that list the slider",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 457.21,
+    "cost_per_1000_companies_reached_when_running_100000_usd": null,
+    "rank": 1,
+    "same_coverage_as_row_above": false
+   },
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "our_product": true,
+    "footnote": null,
+    "companies_searched": 400,
+    "companies_reached": 251,
+    "coverage_percent": 62.8,
+    "emails_that_bounce_percent": 1.7,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 31.98,
+    "plan_for_1000_companies": "Pay per result, no plan",
+    "cost_for_100000_companies_usd": 3197.5,
+    "plan_for_100000_companies": "Pay per result, no plan",
+    "cost_is_approximate": false,
+    "what_is_billed": "$0.02 per person with an email, $0.01 per generic inbox",
+    "pricing_page": "https://listminer.com/",
+    "cost_note": "",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 50.96,
+    "cost_per_1000_companies_reached_when_running_100000_usd": 50.96,
+    "rank": 2,
+    "same_coverage_as_row_above": false
+   },
+   {
+    "tool": "Fiber AI",
+    "website": "https://www.fiber.ai/pricing",
+    "our_product": false,
+    "footnote": null,
+    "companies_searched": 400,
+    "companies_reached": 251,
+    "coverage_percent": 62.8,
+    "emails_that_bounce_percent": 0.4,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 300.0,
+    "plan_for_1000_companies": "Prospector",
+    "cost_for_100000_companies_usd": null,
+    "plan_for_100000_companies": "No self-serve plan is big enough",
+    "cost_is_approximate": false,
+    "what_is_billed": "1 credit per person returned, 2 per work email found",
+    "pricing_page": "https://www.fiber.ai/pricing",
+    "cost_note": "",
+    "price_read_on": "2026-12-19",
+    "cost_per_1000_companies_reached_when_running_1000_usd": 478.09,
+    "cost_per_1000_companies_reached_when_running_100000_usd": null,
+    "rank": 3,
+    "same_coverage_as_row_above": true
+   }
+  ],
+  "combined": [
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "our_product": true,
+    "footnote": null,
+    "coverage_percent": 64.7,
+    "owners_coverage_percent": 66.7,
+    "sales_coverage_percent": 62.8,
+    "cost_for_1000_companies_usd": 31.97,
+    "cost_for_100000_companies_usd": 3196.75,
+    "cost_is_approximate": false,
+    "rank": 1,
+    "chance_gap_to_first_is_luck": null,
+    "tied_with_first": false
+   },
+   {
+    "tool": "Fiber AI",
+    "website": "https://www.fiber.ai/pricing",
+    "our_product": false,
+    "footnote": null,
+    "coverage_percent": 58.9,
+    "owners_coverage_percent": 55.0,
+    "sales_coverage_percent": 62.8,
+    "cost_for_1000_companies_usd": 300.0,
+    "cost_for_100000_companies_usd": null,
+    "cost_is_approximate": false,
+    "rank": 2,
+    "chance_gap_to_first_is_luck": 0.0,
+    "tied_with_first": false
+   },
+   {
+    "tool": "Descovo",
+    "website": "https://descovo.com/pricing",
+    "our_product": false,
+    "footnote": null,
+    "coverage_percent": 58.4,
+    "owners_coverage_percent": 54.6,
+    "sales_coverage_percent": 62.3,
+    "cost_for_1000_companies_usd": 99.0,
+    "cost_for_100000_companies_usd": 4990.0,
+    "cost_is_approximate": false,
+    "rank": 3,
+    "chance_gap_to_first_is_luck": 0.0,
+    "tied_with_first": false
+   }
+  ]
+ },
+ "who_leads_each_need": [
+  {
+   "need": "Owners and top executives",
+   "search": "owners",
+   "companies": 1000,
+   "most_coverage": "ListMiner",
+   "tied_at_the_top": [
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "companies": 1000,
+     "companies_reached": 667,
+     "coverage_percent": 66.7,
+     "cost_for_1000_companies_usd": 31.96,
+     "cost_for_100000_companies_usd": 3196.0,
+     "cost_is_approximate": false,
+     "only_it_reached": null,
+     "only_leader_reached": null,
+     "chance_gap_is_luck": null
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "companies": 1000,
+     "companies_reached": 664,
+     "coverage_percent": 66.4,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_leader_reached": 91,
+     "only_it_reached": 88,
+     "chance_gap_is_luck": 0.881
+    }
+   ],
+   "lowest_cost_of_the_tied_for_1000_companies": "ListMiner",
+   "lowest_cost_of_the_tied_for_100000_companies": "ListMiner",
+   "next_after_the_tie": [
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "companies": 1000,
+     "companies_reached": 554,
+     "coverage_percent": 55.4,
+     "cost_for_1000_companies_usd": 84.0,
+     "cost_for_100000_companies_usd": 4555.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 150,
+     "only_it_reached": 37,
+     "chance_gap_is_luck": 0.0
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "companies": 1000,
+     "companies_reached": 550,
+     "coverage_percent": 55.0,
+     "cost_for_1000_companies_usd": 300.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_leader_reached": 155,
+     "only_it_reached": 38,
+     "chance_gap_is_luck": 0.0
+    }
+   ],
+   "note": ""
+  },
+  {
+   "need": "Sales and marketing leaders",
+   "search": "sales",
+   "companies": 400,
+   "most_coverage": "Lusha",
+   "tied_at_the_top": [
+    {
+     "tool": "Lusha",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 258,
+     "coverage_percent": 64.5,
+     "cost_for_1000_companies_usd": 294.9,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "only_it_reached": null,
+     "only_leader_reached": null,
+     "chance_gap_is_luck": null
+    },
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "companies": 400,
+     "companies_reached": 251,
+     "coverage_percent": 62.8,
+     "cost_for_1000_companies_usd": 31.98,
+     "cost_for_100000_companies_usd": 3197.5,
+     "cost_is_approximate": false,
+     "only_leader_reached": 29,
+     "only_it_reached": 22,
+     "chance_gap_is_luck": 0.401
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 251,
+     "coverage_percent": 62.8,
+     "cost_for_1000_companies_usd": 300.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_leader_reached": 26,
+     "only_it_reached": 19,
+     "chance_gap_is_luck": 0.371
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 249,
+     "coverage_percent": 62.3,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 5522.0,
+     "cost_is_approximate": false,
+     "only_leader_reached": 27,
+     "only_it_reached": 18,
+     "chance_gap_is_luck": 0.233
+    }
+   ],
+   "lowest_cost_of_the_tied_for_1000_companies": "ListMiner",
+   "lowest_cost_of_the_tied_for_100000_companies": "ListMiner",
+   "next_after_the_tie": [
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 223,
+     "coverage_percent": 55.8,
+     "cost_for_1000_companies_usd": 120.0,
+     "cost_for_100000_companies_usd": 5051.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 45,
+     "only_it_reached": 10,
+     "chance_gap_is_luck": 0.0
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 210,
+     "coverage_percent": 52.5,
+     "cost_for_1000_companies_usd": 185.0,
+     "cost_for_100000_companies_usd": 9874.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 62,
+     "only_it_reached": 14,
+     "chance_gap_is_luck": 0.0
+    }
+   ],
+   "note": ""
+  },
+  {
+   "need": "Local businesses",
+   "search": "owners",
+   "companies": 400,
+   "most_coverage": "Openmart",
+   "tied_at_the_top": [
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 217,
+     "coverage_percent": 54.3,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_it_reached": null,
+     "only_leader_reached": null,
+     "chance_gap_is_luck": null
+    },
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "companies": 400,
+     "companies_reached": 202,
+     "coverage_percent": 50.5,
+     "cost_for_1000_companies_usd": 31.96,
+     "cost_for_100000_companies_usd": 3196.0,
+     "cost_is_approximate": false,
+     "only_leader_reached": 46,
+     "only_it_reached": 31,
+     "chance_gap_is_luck": 0.11
+    }
+   ],
+   "lowest_cost_of_the_tied_for_1000_companies": "ListMiner",
+   "lowest_cost_of_the_tied_for_100000_companies": "ListMiner",
+   "next_after_the_tie": [
+    {
+     "tool": "Apollo",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 152,
+     "coverage_percent": 38.0,
+     "cost_for_1000_companies_usd": 65.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": true,
+     "only_leader_reached": 88,
+     "only_it_reached": 23,
+     "chance_gap_is_luck": 0.0
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "companies": 400,
+     "companies_reached": 142,
+     "coverage_percent": 35.5,
+     "cost_for_1000_companies_usd": 84.0,
+     "cost_for_100000_companies_usd": 4555.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 94,
+     "only_it_reached": 19,
+     "chance_gap_is_luck": 0.0
+    }
+   ],
+   "note": "Costs are for the whole 1,000-company mix of this search, not for this group alone."
+  },
+  {
+   "need": "Nationwide companies in six industries",
+   "search": "owners",
+   "companies": 396,
+   "most_coverage": "ListMiner",
+   "tied_at_the_top": [
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "companies": 396,
+     "companies_reached": 298,
+     "coverage_percent": 75.3,
+     "cost_for_1000_companies_usd": 31.96,
+     "cost_for_100000_companies_usd": 3196.0,
+     "cost_is_approximate": false,
+     "only_it_reached": null,
+     "only_leader_reached": null,
+     "chance_gap_is_luck": null
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "companies": 396,
+     "companies_reached": 287,
+     "coverage_percent": 72.5,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_leader_reached": 34,
+     "only_it_reached": 23,
+     "chance_gap_is_luck": 0.185
+    }
+   ],
+   "lowest_cost_of_the_tied_for_1000_companies": "ListMiner",
+   "lowest_cost_of_the_tied_for_100000_companies": "ListMiner",
+   "next_after_the_tie": [
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "companies": 396,
+     "companies_reached": 264,
+     "coverage_percent": 66.7,
+     "cost_for_1000_companies_usd": 84.0,
+     "cost_for_100000_companies_usd": 4555.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 52,
+     "only_it_reached": 18,
+     "chance_gap_is_luck": 0.0
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "companies": 396,
+     "companies_reached": 253,
+     "coverage_percent": 63.9,
+     "cost_for_1000_companies_usd": 185.0,
+     "cost_for_100000_companies_usd": 9664.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 54,
+     "only_it_reached": 9,
+     "chance_gap_is_luck": 0.0
+    }
+   ],
+   "note": "Costs are for the whole 1,000-company mix of this search, not for this group alone."
+  },
+  {
+   "need": "Companies over 1,000 staff",
+   "search": "owners",
+   "companies": 204,
+   "most_coverage": "Fiber AI",
+   "tied_at_the_top": [
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "companies": 204,
+     "companies_reached": 170,
+     "coverage_percent": 83.3,
+     "cost_for_1000_companies_usd": 300.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_it_reached": null,
+     "only_leader_reached": null,
+     "chance_gap_is_luck": null
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "companies": 204,
+     "companies_reached": 169,
+     "coverage_percent": 82.8,
+     "cost_for_1000_companies_usd": 99.0,
+     "cost_for_100000_companies_usd": 4458.0,
+     "cost_is_approximate": false,
+     "only_leader_reached": 1,
+     "only_it_reached": 0,
+     "chance_gap_is_luck": 1.0
+    },
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "companies": 204,
+     "companies_reached": 167,
+     "coverage_percent": 81.9,
+     "cost_for_1000_companies_usd": 31.96,
+     "cost_for_100000_companies_usd": 3196.0,
+     "cost_is_approximate": false,
+     "only_leader_reached": 18,
+     "only_it_reached": 15,
+     "chance_gap_is_luck": 0.728
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "companies": 204,
+     "companies_reached": 160,
+     "coverage_percent": 78.4,
+     "cost_for_1000_companies_usd": 149.0,
+     "cost_for_100000_companies_usd": null,
+     "cost_is_approximate": false,
+     "only_leader_reached": 24,
+     "only_it_reached": 14,
+     "chance_gap_is_luck": 0.143
+    }
+   ],
+   "lowest_cost_of_the_tied_for_1000_companies": "ListMiner",
+   "lowest_cost_of_the_tied_for_100000_companies": "ListMiner",
+   "next_after_the_tie": [
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "companies": 204,
+     "companies_reached": 151,
+     "coverage_percent": 74.0,
+     "cost_for_1000_companies_usd": 185.0,
+     "cost_for_100000_companies_usd": 9664.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 25,
+     "only_it_reached": 6,
+     "chance_gap_is_luck": 0.001
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "companies": 204,
+     "companies_reached": 148,
+     "coverage_percent": 72.5,
+     "cost_for_1000_companies_usd": 84.0,
+     "cost_for_100000_companies_usd": 4555.0,
+     "cost_is_approximate": true,
+     "only_leader_reached": 28,
+     "only_it_reached": 6,
+     "chance_gap_is_luck": 0.0
+    }
+   ],
+   "note": "Costs are for the whole 1,000-company mix of this search, not for this group alone."
+  }
+ ],
+ "fewest_bounces": {
+  "need": "Fewest bounced emails among the 10 tools with the most coverage (owners search)",
+  "tools": [
+   {
+    "tool": "Descovo",
+    "emails_that_bounce_percent": 0.4,
+    "coverage_percent": 54.6
+   },
+   {
+    "tool": "Fiber AI",
+    "emails_that_bounce_percent": 0.5,
+    "coverage_percent": 55.0
+   },
+   {
+    "tool": "Openmart",
+    "emails_that_bounce_percent": 0.6,
+    "coverage_percent": 66.4
+   }
+  ],
+  "listminer": {
+   "emails_that_bounce_percent": 1.1,
+   "place_among_the_10": 4
+  }
+ },
+ "all_tools_together": {
+  "owners": {
+   "tools": 27,
+   "companies": 1000,
+   "reached_by_any_tool": 823,
+   "reached_by_listminer": 667,
+   "reached_only_by_another_tool": 156,
+   "reached_by_no_tool": 177
+  },
+  "sales": {
+   "tools": 27,
+   "companies": 400,
+   "reached_by_any_tool": 301,
+   "reached_by_listminer": 251,
+   "reached_only_by_another_tool": 50,
+   "reached_by_no_tool": 99
+  }
+ },
+ "listminer_beside_each_tool": {
+  "owners": [
+   {
+    "tool": "Openmart",
+    "companies_compared": 1000,
+    "both_reached": 576,
+    "only_listminer_reached": 91,
+    "only_it_reached": 88,
+    "reached_by_either": 755,
+    "chance_gap_is_luck": 0.881
+   },
+   {
+    "tool": "Surfe",
+    "companies_compared": 1000,
+    "both_reached": 517,
+    "only_listminer_reached": 150,
+    "only_it_reached": 37,
+    "reached_by_either": 704,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_compared": 1000,
+    "both_reached": 512,
+    "only_listminer_reached": 155,
+    "only_it_reached": 38,
+    "reached_by_either": 705,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Descovo",
+    "companies_compared": 1000,
+    "both_reached": 509,
+    "only_listminer_reached": 158,
+    "only_it_reached": 37,
+    "reached_by_either": 704,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Apollo",
+    "companies_compared": 932,
+    "both_reached": 458,
+    "only_listminer_reached": 146,
+    "only_it_reached": 40,
+    "reached_by_either": 644,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Clay people search",
+    "companies_compared": 1000,
+    "both_reached": 513,
+    "only_listminer_reached": 154,
+    "only_it_reached": 21,
+    "reached_by_either": 688,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Lusha",
+    "companies_compared": 1000,
+    "both_reached": 456,
+    "only_listminer_reached": 211,
+    "only_it_reached": 48,
+    "reached_by_either": 715,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Wiza",
+    "companies_compared": 1000,
+    "both_reached": 445,
+    "only_listminer_reached": 222,
+    "only_it_reached": 45,
+    "reached_by_either": 712,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_compared": 1000,
+    "both_reached": 443,
+    "only_listminer_reached": 224,
+    "only_it_reached": 44,
+    "reached_by_either": 711,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Data Legion",
+    "companies_compared": 1000,
+    "both_reached": 438,
+    "only_listminer_reached": 229,
+    "only_it_reached": 41,
+    "reached_by_either": 708,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "ContactOut",
+    "companies_compared": 1000,
+    "both_reached": 430,
+    "only_listminer_reached": 237,
+    "only_it_reached": 46,
+    "reached_by_either": 713,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Findymail",
+    "companies_compared": 1000,
+    "both_reached": 433,
+    "only_listminer_reached": 234,
+    "only_it_reached": 20,
+    "reached_by_either": 687,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_compared": 1000,
+    "both_reached": 414,
+    "only_listminer_reached": 253,
+    "only_it_reached": 34,
+    "reached_by_either": 701,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "AI Ark",
+    "companies_compared": 1000,
+    "both_reached": 370,
+    "only_listminer_reached": 297,
+    "only_it_reached": 41,
+    "reached_by_either": 708,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Dropleads",
+    "companies_compared": 1000,
+    "both_reached": 375,
+    "only_listminer_reached": 292,
+    "only_it_reached": 28,
+    "reached_by_either": 695,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LeadMagic",
+    "companies_compared": 1000,
+    "both_reached": 383,
+    "only_listminer_reached": 284,
+    "only_it_reached": 19,
+    "reached_by_either": 686,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Icypeas",
+    "companies_compared": 1000,
+    "both_reached": 391,
+    "only_listminer_reached": 276,
+    "only_it_reached": 8,
+    "reached_by_either": 675,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Prospeo",
+    "companies_compared": 1000,
+    "both_reached": 367,
+    "only_listminer_reached": 300,
+    "only_it_reached": 31,
+    "reached_by_either": 698,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Blitz",
+    "companies_compared": 1000,
+    "both_reached": 383,
+    "only_listminer_reached": 284,
+    "only_it_reached": 12,
+    "reached_by_either": 679,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Hunter",
+    "companies_compared": 1000,
+    "both_reached": 342,
+    "only_listminer_reached": 325,
+    "only_it_reached": 26,
+    "reached_by_either": 693,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "GetLeads",
+    "companies_compared": 1000,
+    "both_reached": 311,
+    "only_listminer_reached": 356,
+    "only_it_reached": 25,
+    "reached_by_either": 692,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Forager",
+    "companies_compared": 1000,
+    "both_reached": 307,
+    "only_listminer_reached": 360,
+    "only_it_reached": 15,
+    "reached_by_either": 682,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_compared": 1000,
+    "both_reached": 299,
+    "only_listminer_reached": 368,
+    "only_it_reached": 23,
+    "reached_by_either": 690,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_compared": 1000,
+    "both_reached": 269,
+    "only_listminer_reached": 398,
+    "only_it_reached": 24,
+    "reached_by_either": 691,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_compared": 1000,
+    "both_reached": 253,
+    "only_listminer_reached": 414,
+    "only_it_reached": 23,
+    "reached_by_either": 690,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_compared": 1000,
+    "both_reached": 259,
+    "only_listminer_reached": 408,
+    "only_it_reached": 11,
+    "reached_by_either": 678,
+    "chance_gap_is_luck": 0.0
+   }
+  ],
+  "sales": [
+   {
+    "tool": "Lusha",
+    "companies_compared": 400,
+    "both_reached": 229,
+    "only_listminer_reached": 22,
+    "only_it_reached": 29,
+    "reached_by_either": 280,
+    "chance_gap_is_luck": 0.401
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_compared": 400,
+    "both_reached": 227,
+    "only_listminer_reached": 24,
+    "only_it_reached": 24,
+    "reached_by_either": 275,
+    "chance_gap_is_luck": 1.0
+   },
+   {
+    "tool": "Descovo",
+    "companies_compared": 400,
+    "both_reached": 227,
+    "only_listminer_reached": 24,
+    "only_it_reached": 22,
+    "reached_by_either": 273,
+    "chance_gap_is_luck": 0.883
+   },
+   {
+    "tool": "Surfe",
+    "companies_compared": 400,
+    "both_reached": 212,
+    "only_listminer_reached": 39,
+    "only_it_reached": 11,
+    "reached_by_either": 262,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Clay people search",
+    "companies_compared": 400,
+    "both_reached": 205,
+    "only_listminer_reached": 46,
+    "only_it_reached": 5,
+    "reached_by_either": 256,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Data Legion",
+    "companies_compared": 400,
+    "both_reached": 197,
+    "only_listminer_reached": 54,
+    "only_it_reached": 13,
+    "reached_by_either": 264,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Apollo",
+    "companies_compared": 332,
+    "both_reached": 153,
+    "only_listminer_reached": 33,
+    "only_it_reached": 18,
+    "reached_by_either": 204,
+    "chance_gap_is_luck": 0.049
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_compared": 400,
+    "both_reached": 183,
+    "only_listminer_reached": 68,
+    "only_it_reached": 17,
+    "reached_by_either": 268,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "ContactOut",
+    "companies_compared": 400,
+    "both_reached": 188,
+    "only_listminer_reached": 63,
+    "only_it_reached": 11,
+    "reached_by_either": 262,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "AI Ark",
+    "companies_compared": 400,
+    "both_reached": 171,
+    "only_listminer_reached": 80,
+    "only_it_reached": 23,
+    "reached_by_either": 274,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_compared": 400,
+    "both_reached": 176,
+    "only_listminer_reached": 75,
+    "only_it_reached": 11,
+    "reached_by_either": 262,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Prospeo",
+    "companies_compared": 400,
+    "both_reached": 177,
+    "only_listminer_reached": 74,
+    "only_it_reached": 8,
+    "reached_by_either": 259,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Blitz",
+    "companies_compared": 400,
+    "both_reached": 176,
+    "only_listminer_reached": 75,
+    "only_it_reached": 8,
+    "reached_by_either": 259,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Wiza",
+    "companies_compared": 400,
+    "both_reached": 170,
+    "only_listminer_reached": 81,
+    "only_it_reached": 13,
+    "reached_by_either": 264,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Hunter",
+    "companies_compared": 400,
+    "both_reached": 157,
+    "only_listminer_reached": 94,
+    "only_it_reached": 13,
+    "reached_by_either": 264,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Findymail",
+    "companies_compared": 400,
+    "both_reached": 156,
+    "only_listminer_reached": 95,
+    "only_it_reached": 9,
+    "reached_by_either": 260,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Openmart",
+    "companies_compared": 400,
+    "both_reached": 143,
+    "only_listminer_reached": 108,
+    "only_it_reached": 17,
+    "reached_by_either": 268,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LeadMagic",
+    "companies_compared": 400,
+    "both_reached": 152,
+    "only_listminer_reached": 99,
+    "only_it_reached": 6,
+    "reached_by_either": 257,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_compared": 400,
+    "both_reached": 146,
+    "only_listminer_reached": 105,
+    "only_it_reached": 11,
+    "reached_by_either": 262,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Dropleads",
+    "companies_compared": 400,
+    "both_reached": 149,
+    "only_listminer_reached": 102,
+    "only_it_reached": 3,
+    "reached_by_either": 254,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Forager",
+    "companies_compared": 400,
+    "both_reached": 142,
+    "only_listminer_reached": 109,
+    "only_it_reached": 1,
+    "reached_by_either": 252,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "Icypeas",
+    "companies_compared": 400,
+    "both_reached": 136,
+    "only_listminer_reached": 115,
+    "only_it_reached": 0,
+    "reached_by_either": 251,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "GetLeads",
+    "companies_compared": 400,
+    "both_reached": 127,
+    "only_listminer_reached": 124,
+    "only_it_reached": 6,
+    "reached_by_either": 257,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_compared": 400,
+    "both_reached": 127,
+    "only_listminer_reached": 124,
+    "only_it_reached": 1,
+    "reached_by_either": 252,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_compared": 400,
+    "both_reached": 119,
+    "only_listminer_reached": 132,
+    "only_it_reached": 8,
+    "reached_by_either": 259,
+    "chance_gap_is_luck": 0.0
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_compared": 400,
+    "both_reached": 10,
+    "only_listminer_reached": 241,
+    "only_it_reached": 1,
+    "reached_by_either": 252,
+    "chance_gap_is_luck": 0.0
+   }
+  ]
+ },
+ "where_listminer_is_not_first": {
+  "by_niche_and_size": [
+   {
+    "where": "Heating and air (niche, 100 companies)",
+    "first": "Openmart",
+    "first_percent": 57.0,
+    "listminer_percent": 45.0,
+    "listminer_place": 2
+   },
+   {
+    "where": "Dentists (niche, 100 companies)",
+    "first": "Openmart",
+    "first_percent": 40.0,
+    "listminer_percent": 31.0,
+    "listminer_place": 2
+   },
+   {
+    "where": "Over 1,000 staff (niche, 204 companies)",
+    "first": "Fiber AI",
+    "first_percent": 83.3,
+    "listminer_percent": 81.9,
+    "listminer_place": 3
+   },
+   {
+    "where": "Over 10,000 (company size, owners search, 102 companies)",
+    "first": "Fiber AI",
+    "first_percent": 90.2,
+    "listminer_percent": 83.3,
+    "listminer_place": 3
+   },
+   {
+    "where": "Size unknown (company size, owners search, 236 companies)",
+    "first": "Openmart",
+    "first_percent": 41.9,
+    "listminer_percent": 33.5,
+    "listminer_place": 2
+   },
+   {
+    "where": "51 to 200 (company size, sales and marketing search, 100 companies)",
+    "first": "Fiber AI and Lusha",
+    "first_percent": 36.0,
+    "listminer_percent": 35.0,
+    "listminer_place": 3
+   },
+   {
+    "where": "201 to 1,000 (company size, sales and marketing search, 100 companies)",
+    "first": "Lusha",
+    "first_percent": 59.0,
+    "listminer_percent": 54.0,
+    "listminer_place": 5
+   },
+   {
+    "where": "Over 10,000 (company size, sales and marketing search, 100 companies)",
+    "first": "Lusha",
+    "first_percent": 87.0,
+    "listminer_percent": 83.0,
+    "listminer_place": 2
+   },
+   {
+    "where": "Sales and marketing leaders (400 companies)",
+    "first": "Lusha",
+    "first_percent": 64.5,
+    "listminer_percent": 62.8,
+    "listminer_place": 2
+   }
+  ],
+  "other": {
+   "tools_with_fewer_bounced_emails": [
+    "Openmart",
+    "Fiber AI",
+    "Descovo",
+    "Findymail",
+    "QuickEnrich",
+    "Icypeas",
+    "Prospeo",
+    "Forager",
+    "LocalPipe",
+    "CompanyEnrich"
+   ],
+   "listminer_emails_that_bounce_percent": 1.1,
+   "tools_that_cost_less_for_1000_companies": [
+    {
+     "tool": "Crawl4AI",
+     "cost_usd": 10.0,
+     "coverage_percent": 32.2
+    },
+    {
+     "tool": "Icypeas",
+     "cost_usd": 19.0,
+     "coverage_percent": 39.9
+    },
+    {
+     "tool": "Dropleads",
+     "cost_usd": 29.0,
+     "coverage_percent": 40.3
+    },
+    {
+     "tool": "QuickEnrich",
+     "cost_usd": 29.0,
+     "coverage_percent": 44.8
+    }
+   ],
+   "tools_that_cost_less_for_100000_companies": [
+    {
+     "tool": "Blitz",
+     "cost_usd": 99.0,
+     "coverage_percent": 39.5
+    },
+    {
+     "tool": "QuickEnrich",
+     "cost_usd": 99.0,
+     "coverage_percent": 44.8
+    },
+    {
+     "tool": "Crawl4AI",
+     "cost_usd": 294.0,
+     "coverage_percent": 32.2
+    },
+    {
+     "tool": "Icypeas",
+     "cost_usd": 445.0,
+     "coverage_percent": 39.9
+    },
+    {
+     "tool": "GetLeads",
+     "cost_usd": 497.0,
+     "coverage_percent": 33.6
+    },
+    {
+     "tool": "LeadOcean",
+     "cost_usd": 497.0,
+     "coverage_percent": 27.6
+    },
+    {
+     "tool": "LeadMagic",
+     "cost_usd": 499.0,
+     "coverage_percent": 40.2
+    },
+    {
+     "tool": "Findymail",
+     "cost_usd": 999.0,
+     "coverage_percent": 45.3
+    },
+    {
+     "tool": "AI Ark",
+     "cost_usd": 1249.0,
+     "coverage_percent": 41.1
+    }
+   ],
+   "listminer_cost_usd": {
+    "for_1000_companies": 31.96,
+    "for_100000_companies": 3196.0
+   },
+   "company_emails": {
+    "most_working_company_emails_from_any_source": "Openmart",
+    "most_emails_returned": "Hunter"
+   }
+  }
+ },
+ "company_emails": {
+  "what": "Six tools can also return a company email with no person’s name, like info@. We looked for every one of those emails on the company’s own website.",
+  "ranked_by": "companies_with_a_working_email_that_is_on_the_website",
+  "rows": [
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "our_product": true,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 586,
+    "percent_of_companies": 58.6,
+    "emails_returned": 1363,
+    "emails_found_on_the_website": 1359,
+    "percent_found_on_the_website": 99.7,
+    "companies_with_a_working_company_email_from_any_source": 589,
+    "emails_that_bounce_percent": 0.0,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 13.63,
+    "plan_for_1000_companies": "Pay per result, no plan",
+    "cost_is_approximate": false,
+    "chance_gap_to_first_is_luck": null,
+    "rank": 1,
+    "tied_with_first": false
+   },
+   {
+    "tool": "Hunter",
+    "website": "https://hunter.io/pricing",
+    "our_product": false,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 576,
+    "percent_of_companies": 57.6,
+    "emails_returned": 3029,
+    "emails_found_on_the_website": 1644,
+    "percent_found_on_the_website": 54.3,
+    "companies_with_a_working_company_email_from_any_source": 666,
+    "emails_that_bounce_percent": 13.6,
+    "bounce_band": "10% or more",
+    "cost_for_1000_companies_usd": 149.0,
+    "plan_for_1000_companies": "Growth",
+    "cost_is_approximate": true,
+    "chance_gap_to_first_is_luck": 0.645,
+    "rank": 2,
+    "tied_with_first": true
+   },
+   {
+    "tool": "Openmart",
+    "website": "https://www.openmart.com/pricing",
+    "our_product": false,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 400,
+    "percent_of_companies": 40.0,
+    "emails_returned": 905,
+    "emails_found_on_the_website": 402,
+    "percent_found_on_the_website": 44.4,
+    "companies_with_a_working_company_email_from_any_source": 888,
+    "emails_that_bounce_percent": 1.9,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 149.0,
+    "plan_for_1000_companies": "Starter",
+    "cost_is_approximate": true,
+    "chance_gap_to_first_is_luck": 0.0,
+    "rank": 3,
+    "tied_with_first": false
+   },
+   {
+    "tool": "QuickEnrich",
+    "website": "https://quickenrich.io/pricing",
+    "our_product": false,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 231,
+    "percent_of_companies": 23.1,
+    "emails_returned": 707,
+    "emails_found_on_the_website": 237,
+    "percent_found_on_the_website": 33.5,
+    "companies_with_a_working_company_email_from_any_source": 430,
+    "emails_that_bounce_percent": 2.4,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 29.0,
+    "plan_for_1000_companies": "Starter",
+    "cost_is_approximate": true,
+    "chance_gap_to_first_is_luck": 0.0,
+    "rank": 4,
+    "tied_with_first": false
+   },
+   {
+    "tool": "Icypeas",
+    "website": "https://www.icypeas.com/pricing",
+    "our_product": false,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 230,
+    "percent_of_companies": 23.0,
+    "emails_returned": 898,
+    "emails_found_on_the_website": 274,
+    "percent_found_on_the_website": 30.5,
+    "companies_with_a_working_company_email_from_any_source": 446,
+    "emails_that_bounce_percent": 4.1,
+    "bounce_band": "3% to 10%",
+    "cost_for_1000_companies_usd": 19.0,
+    "plan_for_1000_companies": "Basic",
+    "cost_is_approximate": false,
+    "chance_gap_to_first_is_luck": 0.0,
+    "rank": 5,
+    "tied_with_first": false
+   },
+   {
+    "tool": "LocalPipe",
+    "website": "https://localpipe.io/",
+    "our_product": false,
+    "companies_searched": 1000,
+    "companies_with_a_working_email_that_is_on_the_website": 164,
+    "percent_of_companies": 16.4,
+    "emails_returned": 196,
+    "emails_found_on_the_website": 166,
+    "percent_found_on_the_website": 84.7,
+    "companies_with_a_working_company_email_from_any_source": 193,
+    "emails_that_bounce_percent": 1.5,
+    "bounce_band": "under 3%",
+    "cost_for_1000_companies_usd": 57.0,
+    "plan_for_1000_companies": "Starter",
+    "cost_is_approximate": true,
+    "chance_gap_to_first_is_luck": 0.0,
+    "rank": 6,
+    "tied_with_first": false
+   }
+  ],
+  "kinds_of_address": [
+   {
+    "tool": "Openmart",
+    "emails returned": 905,
+    "shared inbox on the company's domain": 240,
+    "other address on the company's domain": 562,
+    "address on another domain": 103
+   },
+   {
+    "tool": "ListMiner",
+    "emails returned": 1363,
+    "shared inbox on the company's domain": 385,
+    "other address on the company's domain": 670,
+    "address on another domain": 308
+   },
+   {
+    "tool": "Hunter",
+    "emails returned": 3029,
+    "shared inbox on the company's domain": 1158,
+    "other address on the company's domain": 1871,
+    "address on another domain": 0
+   },
+   {
+    "tool": "QuickEnrich",
+    "emails returned": 707,
+    "shared inbox on the company's domain": 160,
+    "other address on the company's domain": 102,
+    "address on another domain": 445
+   },
+   {
+    "tool": "Icypeas",
+    "emails returned": 898,
+    "shared inbox on the company's domain": 853,
+    "other address on the company's domain": 45,
+    "address on another domain": 0
+   },
+   {
+    "tool": "LocalPipe",
+    "emails returned": 196,
+    "shared inbox on the company's domain": 78,
+    "other address on the company's domain": 60,
+    "address on another domain": 58
+   }
+  ]
+ },
+ "coverage_by_niche": {
+  "search": "owners",
+  "columns": [
+   {
+    "key": "heating and air",
+    "label": "Heating and air",
+    "companies": 100,
+    "most_coverage": "Openmart",
+    "most_coverage_tools": [
+     "Openmart"
+    ],
+    "most_coverage_percent": 57.0,
+    "listminer_percent": 45.0,
+    "listminer_place": 2
+   },
+   {
+    "key": "dentists",
+    "label": "Dentists",
+    "companies": 100,
+    "most_coverage": "Openmart",
+    "most_coverage_tools": [
+     "Openmart"
+    ],
+    "most_coverage_percent": 40.0,
+    "listminer_percent": 31.0,
+    "listminer_place": 2
+   },
+   {
+    "key": "law firms",
+    "label": "Law firms",
+    "companies": 100,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 62.0,
+    "listminer_percent": 62.0,
+    "listminer_place": 1
+   },
+   {
+    "key": "property managers",
+    "label": "Property managers",
+    "companies": 100,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 64.0,
+    "listminer_percent": 64.0,
+    "listminer_place": 1
+   },
+   {
+    "key": "software",
+    "label": "Software",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 72.7,
+    "listminer_percent": 72.7,
+    "listminer_place": 1
+   },
+   {
+    "key": "agencies",
+    "label": "Agencies",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 80.3,
+    "listminer_percent": 80.3,
+    "listminer_place": 1
+   },
+   {
+    "key": "manufacturing",
+    "label": "Manufacturing",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 68.2,
+    "listminer_percent": 68.2,
+    "listminer_place": 1
+   },
+   {
+    "key": "staffing",
+    "label": "Staffing",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 84.8,
+    "listminer_percent": 84.8,
+    "listminer_place": 1
+   },
+   {
+    "key": "finance",
+    "label": "Finance",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 80.3,
+    "listminer_percent": 80.3,
+    "listminer_place": 1
+   },
+   {
+    "key": "logistics",
+    "label": "Logistics",
+    "companies": 66,
+    "most_coverage": "ListMiner",
+    "most_coverage_tools": [
+     "ListMiner"
+    ],
+    "most_coverage_percent": 65.2,
+    "listminer_percent": 65.2,
+    "listminer_place": 1
+   },
+   {
+    "key": "large",
+    "label": "Over 1,000 staff",
+    "companies": 204,
+    "most_coverage": "Fiber AI",
+    "most_coverage_tools": [
+     "Fiber AI"
+    ],
+    "most_coverage_percent": 83.3,
+    "listminer_percent": 81.9,
+    "listminer_place": 3
+   }
+  ],
+  "rows": [
+   {
+    "tool": "ListMiner",
+    "our_product": true,
+    "coverage_percent": [
+     45.0,
+     31.0,
+     62.0,
+     64.0,
+     72.7,
+     80.3,
+     68.2,
+     84.8,
+     80.3,
+     65.2,
+     81.9
+    ]
+   },
+   {
+    "tool": "Openmart",
+    "our_product": false,
+    "coverage_percent": [
+     57.0,
+     40.0,
+     58.0,
+     62.0,
+     68.2,
+     78.8,
+     65.2,
+     80.3,
+     78.8,
+     63.6,
+     78.4
+    ]
+   },
+   {
+    "tool": "Surfe",
+    "our_product": false,
+    "coverage_percent": [
+     34.0,
+     16.0,
+     48.0,
+     44.0,
+     65.2,
+     68.2,
+     65.2,
+     75.8,
+     71.2,
+     54.5,
+     72.5
+    ]
+   },
+   {
+    "tool": "Fiber AI",
+    "our_product": false,
+    "coverage_percent": [
+     25.0,
+     16.0,
+     42.0,
+     45.0,
+     69.7,
+     75.8,
+     53.0,
+     71.2,
+     65.2,
+     47.0,
+     83.3
+    ]
+   },
+   {
+    "tool": "Descovo",
+    "our_product": false,
+    "coverage_percent": [
+     25.0,
+     16.0,
+     43.0,
+     41.0,
+     68.2,
+     77.3,
+     53.0,
+     71.2,
+     63.6,
+     48.5,
+     82.8
+    ]
+   },
+   {
+    "tool": "Apollo",
+    "our_product": false,
+    "coverage_percent": [
+     35.0,
+     21.0,
+     49.0,
+     47.0,
+     56.1,
+     71.2,
+     62.1,
+     65.2,
+     66.7,
+     56.1,
+     71.3
+    ]
+   },
+   {
+    "tool": "Clay people search",
+    "our_product": false,
+    "coverage_percent": [
+     25.0,
+     15.0,
+     42.0,
+     48.0,
+     65.2,
+     75.8,
+     53.0,
+     72.7,
+     72.7,
+     43.9,
+     74.0
+    ]
+   },
+   {
+    "tool": "Lusha",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     21.0,
+     34.0,
+     39.0,
+     63.6,
+     65.2,
+     50.0,
+     72.7,
+     65.2,
+     54.5,
+     70.6
+    ]
+   },
+   {
+    "tool": "Wiza",
+    "our_product": false,
+    "coverage_percent": [
+     31.0,
+     20.0,
+     35.0,
+     44.0,
+     57.6,
+     57.6,
+     45.5,
+     59.1,
+     62.1,
+     47.0,
+     70.1
+    ]
+   },
+   {
+    "tool": "Leadsforge",
+    "our_product": false,
+    "coverage_percent": [
+     32.0,
+     14.0,
+     47.0,
+     47.0,
+     57.6,
+     60.6,
+     57.6,
+     71.2,
+     68.2,
+     54.5,
+     50.5
+    ]
+   },
+   {
+    "tool": "Data Legion",
+    "our_product": false,
+    "coverage_percent": [
+     32.0,
+     17.0,
+     47.0,
+     39.0,
+     56.1,
+     63.6,
+     63.6,
+     60.6,
+     60.6,
+     48.5,
+     54.4
+    ]
+   },
+   {
+    "tool": "ContactOut",
+    "our_product": false,
+    "coverage_percent": [
+     22.0,
+     15.0,
+     46.0,
+     41.0,
+     59.1,
+     68.2,
+     50.0,
+     72.7,
+     63.6,
+     51.5,
+     54.4
+    ]
+   },
+   {
+    "tool": "Findymail",
+    "our_product": false,
+    "coverage_percent": [
+     24.0,
+     16.0,
+     37.0,
+     38.0,
+     59.1,
+     71.2,
+     53.0,
+     63.6,
+     66.7,
+     45.5,
+     49.5
+    ]
+   },
+   {
+    "tool": "QuickEnrich",
+    "our_product": false,
+    "coverage_percent": [
+     29.0,
+     17.0,
+     42.0,
+     37.0,
+     33.3,
+     60.6,
+     48.5,
+     48.5,
+     57.6,
+     43.9,
+     63.7
+    ]
+   },
+   {
+    "tool": "AI Ark",
+    "our_product": false,
+    "coverage_percent": [
+     28.0,
+     15.0,
+     41.0,
+     40.0,
+     51.5,
+     56.1,
+     45.5,
+     69.7,
+     50.0,
+     45.5,
+     37.7
+    ]
+   },
+   {
+    "tool": "Dropleads",
+    "our_product": false,
+    "coverage_percent": [
+     24.0,
+     8.0,
+     45.0,
+     34.0,
+     53.0,
+     48.5,
+     43.9,
+     60.6,
+     47.0,
+     34.8,
+     50.0
+    ]
+   },
+   {
+    "tool": "LeadMagic",
+    "our_product": false,
+    "coverage_percent": [
+     26.0,
+     13.0,
+     37.0,
+     35.0,
+     51.5,
+     63.6,
+     43.9,
+     66.7,
+     57.6,
+     45.5,
+     36.3
+    ]
+   },
+   {
+    "tool": "Icypeas",
+    "our_product": false,
+    "coverage_percent": [
+     23.0,
+     13.0,
+     43.0,
+     37.0,
+     45.5,
+     63.6,
+     33.3,
+     54.5,
+     43.9,
+     42.4,
+     47.1
+    ]
+   },
+   {
+    "tool": "Prospeo",
+    "our_product": false,
+    "coverage_percent": [
+     26.0,
+     18.0,
+     42.0,
+     35.0,
+     36.4,
+     59.1,
+     45.5,
+     47.0,
+     56.1,
+     51.5,
+     40.2
+    ]
+   },
+   {
+    "tool": "Blitz",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     10.0,
+     34.0,
+     31.0,
+     47.0,
+     60.6,
+     39.4,
+     59.1,
+     59.1,
+     37.9,
+     48.5
+    ]
+   },
+   {
+    "tool": "Hunter",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     10.0,
+     36.0,
+     23.0,
+     39.4,
+     40.9,
+     43.9,
+     51.5,
+     50.0,
+     40.9,
+     50.0
+    ]
+   },
+   {
+    "tool": "GetLeads",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     17.0,
+     38.0,
+     26.0,
+     43.9,
+     48.5,
+     45.5,
+     57.6,
+     51.5,
+     34.8,
+     23.5
+    ]
+   },
+   {
+    "tool": "Forager",
+    "our_product": false,
+    "coverage_percent": [
+     22.0,
+     11.0,
+     35.0,
+     32.0,
+     37.9,
+     62.1,
+     36.4,
+     56.1,
+     42.4,
+     36.4,
+     21.1
+    ]
+   },
+   {
+    "tool": "Crawl4AI",
+    "our_product": false,
+    "coverage_percent": [
+     31.0,
+     6.0,
+     30.0,
+     24.0,
+     30.3,
+     36.4,
+     36.4,
+     42.4,
+     33.3,
+     39.4,
+     42.6
+    ]
+   },
+   {
+    "tool": "LocalPipe",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     11.0,
+     32.0,
+     24.0,
+     33.3,
+     28.8,
+     30.3,
+     59.1,
+     45.5,
+     39.4,
+     24.0
+    ]
+   },
+   {
+    "tool": "LeadOcean",
+    "our_product": false,
+    "coverage_percent": [
+     21.0,
+     18.0,
+     40.0,
+     32.0,
+     30.3,
+     31.8,
+     30.3,
+     53.0,
+     36.4,
+     36.4,
+     10.3
+    ]
+   },
+   {
+    "tool": "CompanyEnrich",
+    "our_product": false,
+    "coverage_percent": [
+     12.0,
+     8.0,
+     33.0,
+     28.0,
+     24.2,
+     59.1,
+     16.7,
+     39.4,
+     33.3,
+     30.3,
+     27.0
+    ]
+   }
+  ]
+ },
+ "coverage_by_company_size": {
+  "owners": {
+   "columns": [
+    {
+     "key": "1-10",
+     "label": "1 to 10 staff",
+     "companies": 112,
+     "most_coverage": "ListMiner and Openmart",
+     "most_coverage_tools": [
+      "ListMiner",
+      "Openmart"
+     ],
+     "most_coverage_percent": 61.6,
+     "listminer_percent": 61.6,
+     "listminer_place": 1
+    },
+    {
+     "key": "11-50",
+     "label": "11 to 50",
+     "companies": 190,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 74.2,
+     "listminer_percent": 74.2,
+     "listminer_place": 1
+    },
+    {
+     "key": "51-200",
+     "label": "51 to 200",
+     "companies": 139,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 80.6,
+     "listminer_percent": 80.6,
+     "listminer_place": 1
+    },
+    {
+     "key": "201-1000",
+     "label": "201 to 1,000",
+     "companies": 117,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 82.9,
+     "listminer_percent": 82.9,
+     "listminer_place": 1
+    },
+    {
+     "key": "1001-10000",
+     "label": "1,001 to 10,000",
+     "companies": 104,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 80.8,
+     "listminer_percent": 80.8,
+     "listminer_place": 1
+    },
+    {
+     "key": "10001+",
+     "label": "Over 10,000",
+     "companies": 102,
+     "most_coverage": "Fiber AI",
+     "most_coverage_tools": [
+      "Fiber AI"
+     ],
+     "most_coverage_percent": 90.2,
+     "listminer_percent": 83.3,
+     "listminer_place": 3
+    },
+    {
+     "key": "unknown",
+     "label": "Size unknown",
+     "companies": 236,
+     "most_coverage": "Openmart",
+     "most_coverage_tools": [
+      "Openmart"
+     ],
+     "most_coverage_percent": 41.9,
+     "listminer_percent": 33.5,
+     "listminer_place": 2
+    }
+   ],
+   "rows": [
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "coverage_percent": [
+      61.6,
+      74.2,
+      80.6,
+      82.9,
+      80.8,
+      83.3,
+      33.5
+     ]
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "coverage_percent": [
+      61.6,
+      73.7,
+      74.1,
+      77.8,
+      76.0,
+      81.4,
+      41.9
+     ]
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "coverage_percent": [
+      51.8,
+      62.6,
+      71.9,
+      73.5,
+      67.3,
+      78.4,
+      17.4
+     ]
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "coverage_percent": [
+      41.1,
+      56.3,
+      74.1,
+      75.2,
+      76.9,
+      90.2,
+      14.4
+     ]
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "coverage_percent": [
+      41.1,
+      56.3,
+      71.9,
+      75.2,
+      76.9,
+      89.2,
+      14.4
+     ]
+    },
+    {
+     "tool": "Apollo",
+     "our_product": false,
+     "coverage_percent": [
+      50.9,
+      62.1,
+      68.3,
+      72.6,
+      62.9,
+      79.4,
+      19.1
+     ]
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "coverage_percent": [
+      49.1,
+      60.0,
+      70.5,
+      72.6,
+      72.1,
+      76.5,
+      12.3
+     ]
+    },
+    {
+     "tool": "Lusha",
+     "our_product": false,
+     "coverage_percent": [
+      34.8,
+      57.4,
+      66.9,
+      71.8,
+      70.2,
+      70.6,
+      14.4
+     ]
+    },
+    {
+     "tool": "Wiza",
+     "our_product": false,
+     "coverage_percent": [
+      41.1,
+      52.6,
+      59.7,
+      64.1,
+      67.3,
+      72.5,
+      17.8
+     ]
+    },
+    {
+     "tool": "Leadsforge",
+     "our_product": false,
+     "coverage_percent": [
+      44.6,
+      56.8,
+      72.7,
+      71.8,
+      51.9,
+      49.0,
+      16.9
+     ]
+    },
+    {
+     "tool": "Data Legion",
+     "our_product": false,
+     "coverage_percent": [
+      38.4,
+      56.3,
+      68.3,
+      69.2,
+      58.7,
+      51.0,
+      16.9
+     ]
+    },
+    {
+     "tool": "ContactOut",
+     "our_product": false,
+     "coverage_percent": [
+      42.9,
+      54.7,
+      66.2,
+      68.4,
+      55.8,
+      52.9,
+      16.9
+     ]
+    },
+    {
+     "tool": "Findymail",
+     "our_product": false,
+     "coverage_percent": [
+      39.3,
+      50.5,
+      69.1,
+      70.1,
+      41.3,
+      58.8,
+      13.6
+     ]
+    },
+    {
+     "tool": "QuickEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      34.8,
+      45.8,
+      58.3,
+      55.6,
+      58.7,
+      69.6,
+      18.6
+     ]
+    },
+    {
+     "tool": "AI Ark",
+     "our_product": false,
+     "coverage_percent": [
+      38.4,
+      53.2,
+      54.7,
+      62.4,
+      41.3,
+      35.3,
+      16.5
+     ]
+    },
+    {
+     "tool": "Dropleads",
+     "our_product": false,
+     "coverage_percent": [
+      33.0,
+      45.8,
+      57.6,
+      53.8,
+      51.9,
+      49.0,
+      13.6
+     ]
+    },
+    {
+     "tool": "LeadMagic",
+     "our_product": false,
+     "coverage_percent": [
+      37.5,
+      50.0,
+      64.7,
+      61.5,
+      42.3,
+      29.4,
+      12.3
+     ]
+    },
+    {
+     "tool": "Icypeas",
+     "our_product": false,
+     "coverage_percent": [
+      40.2,
+      46.3,
+      52.5,
+      48.7,
+      50.0,
+      44.1,
+      16.5
+     ]
+    },
+    {
+     "tool": "Prospeo",
+     "our_product": false,
+     "coverage_percent": [
+      28.6,
+      52.1,
+      58.3,
+      57.3,
+      43.3,
+      38.2,
+      14.8
+     ]
+    },
+    {
+     "tool": "Blitz",
+     "our_product": false,
+     "coverage_percent": [
+      31.3,
+      45.8,
+      58.3,
+      60.7,
+      50.0,
+      47.1,
+      8.9
+     ]
+    },
+    {
+     "tool": "Hunter",
+     "our_product": false,
+     "coverage_percent": [
+      26.8,
+      38.9,
+      52.5,
+      53.8,
+      46.2,
+      53.9,
+      10.6
+     ]
+    },
+    {
+     "tool": "GetLeads",
+     "our_product": false,
+     "coverage_percent": [
+      29.5,
+      46.3,
+      53.2,
+      45.3,
+      31.7,
+      14.7,
+      16.9
+     ]
+    },
+    {
+     "tool": "Forager",
+     "our_product": false,
+     "coverage_percent": [
+      30.4,
+      45.8,
+      54.7,
+      46.2,
+      19.2,
+      23.5,
+      11.4
+     ]
+    },
+    {
+     "tool": "Crawl4AI",
+     "our_product": false,
+     "coverage_percent": [
+      27.7,
+      30.0,
+      43.9,
+      47.0,
+      43.3,
+      42.2,
+      12.7
+     ]
+    },
+    {
+     "tool": "LocalPipe",
+     "our_product": false,
+     "coverage_percent": [
+      30.4,
+      39.5,
+      41.0,
+      41.9,
+      26.0,
+      21.6,
+      12.3
+     ]
+    },
+    {
+     "tool": "LeadOcean",
+     "our_product": false,
+     "coverage_percent": [
+      33.0,
+      42.6,
+      44.6,
+      35.0,
+      14.4,
+      7.8,
+      13.6
+     ]
+    },
+    {
+     "tool": "CompanyEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      24.1,
+      32.6,
+      42.4,
+      37.6,
+      30.8,
+      23.5,
+      9.3
+     ]
+    }
+   ]
+  },
+  "sales": {
+   "columns": [
+    {
+     "key": "51-200",
+     "label": "51 to 200",
+     "companies": 100,
+     "most_coverage": "Fiber AI and Lusha",
+     "most_coverage_tools": [
+      "Fiber AI",
+      "Lusha"
+     ],
+     "most_coverage_percent": 36.0,
+     "listminer_percent": 35.0,
+     "listminer_place": 3
+    },
+    {
+     "key": "201-1000",
+     "label": "201 to 1,000",
+     "companies": 100,
+     "most_coverage": "Lusha",
+     "most_coverage_tools": [
+      "Lusha"
+     ],
+     "most_coverage_percent": 59.0,
+     "listminer_percent": 54.0,
+     "listminer_place": 5
+    },
+    {
+     "key": "1001-10000",
+     "label": "1,001 to 10,000",
+     "companies": 100,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 79.0,
+     "listminer_percent": 79.0,
+     "listminer_place": 1
+    },
+    {
+     "key": "10001+",
+     "label": "Over 10,000",
+     "companies": 100,
+     "most_coverage": "Lusha",
+     "most_coverage_tools": [
+      "Lusha"
+     ],
+     "most_coverage_percent": 87.0,
+     "listminer_percent": 83.0,
+     "listminer_place": 2
+    }
+   ],
+   "rows": [
+    {
+     "tool": "Lusha",
+     "our_product": false,
+     "coverage_percent": [
+      36.0,
+      59.0,
+      76.0,
+      87.0
+     ]
+    },
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "coverage_percent": [
+      35.0,
+      54.0,
+      79.0,
+      83.0
+     ]
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "coverage_percent": [
+      36.0,
+      56.0,
+      76.0,
+      83.0
+     ]
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "coverage_percent": [
+      35.0,
+      56.0,
+      76.0,
+      82.0
+     ]
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "coverage_percent": [
+      30.0,
+      52.0,
+      68.0,
+      73.0
+     ]
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "coverage_percent": [
+      30.0,
+      55.0,
+      67.0,
+      58.0
+     ]
+    },
+    {
+     "tool": "Data Legion",
+     "our_product": false,
+     "coverage_percent": [
+      30.0,
+      47.0,
+      63.0,
+      70.0
+     ]
+    },
+    {
+     "tool": "Apollo",
+     "our_product": false,
+     "coverage_percent": [
+      30.0,
+      51.0,
+      60.6,
+      75.8
+     ]
+    },
+    {
+     "tool": "Leadsforge",
+     "our_product": false,
+     "coverage_percent": [
+      31.0,
+      46.0,
+      67.0,
+      56.0
+     ]
+    },
+    {
+     "tool": "ContactOut",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      49.0,
+      64.0,
+      64.0
+     ]
+    },
+    {
+     "tool": "AI Ark",
+     "our_product": false,
+     "coverage_percent": [
+      25.0,
+      42.0,
+      56.0,
+      71.0
+     ]
+    },
+    {
+     "tool": "QuickEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      24.0,
+      34.0,
+      60.0,
+      69.0
+     ]
+    },
+    {
+     "tool": "Prospeo",
+     "our_product": false,
+     "coverage_percent": [
+      24.0,
+      35.0,
+      55.0,
+      71.0
+     ]
+    },
+    {
+     "tool": "Blitz",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      43.0,
+      58.0,
+      61.0
+     ]
+    },
+    {
+     "tool": "Wiza",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      32.0,
+      55.0,
+      74.0
+     ]
+    },
+    {
+     "tool": "Hunter",
+     "our_product": false,
+     "coverage_percent": [
+      12.0,
+      31.0,
+      61.0,
+      66.0
+     ]
+    },
+    {
+     "tool": "Findymail",
+     "our_product": false,
+     "coverage_percent": [
+      30.0,
+      49.0,
+      53.0,
+      33.0
+     ]
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "coverage_percent": [
+      27.0,
+      38.0,
+      41.0,
+      54.0
+     ]
+    },
+    {
+     "tool": "LeadMagic",
+     "our_product": false,
+     "coverage_percent": [
+      20.0,
+      33.0,
+      52.0,
+      53.0
+     ]
+    },
+    {
+     "tool": "Crawl4AI",
+     "our_product": false,
+     "coverage_percent": [
+      18.0,
+      31.0,
+      60.0,
+      48.0
+     ]
+    },
+    {
+     "tool": "Dropleads",
+     "our_product": false,
+     "coverage_percent": [
+      16.0,
+      33.0,
+      44.0,
+      59.0
+     ]
+    },
+    {
+     "tool": "Forager",
+     "our_product": false,
+     "coverage_percent": [
+      21.0,
+      32.0,
+      43.0,
+      47.0
+     ]
+    },
+    {
+     "tool": "Icypeas",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      31.0,
+      45.0,
+      38.0
+     ]
+    },
+    {
+     "tool": "GetLeads",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      34.0,
+      45.0,
+      32.0
+     ]
+    },
+    {
+     "tool": "CompanyEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      18.0,
+      35.0,
+      44.0,
+      31.0
+     ]
+    },
+    {
+     "tool": "LeadOcean",
+     "our_product": false,
+     "coverage_percent": [
+      24.0,
+      30.0,
+      42.0,
+      31.0
+     ]
+    },
+    {
+     "tool": "LocalPipe",
+     "our_product": false,
+     "coverage_percent": [
+      2.0,
+      1.0,
+      6.0,
+      2.0
+     ]
+    }
+   ]
+  }
+ },
+ "coverage_by_group": {
+  "owners": {
+   "columns": [
+    {
+     "key": "Local",
+     "label": "Local businesses",
+     "companies": 400,
+     "most_coverage": "Openmart",
+     "most_coverage_tools": [
+      "Openmart"
+     ],
+     "most_coverage_percent": 54.3,
+     "listminer_percent": 50.5,
+     "listminer_place": 2
+    },
+    {
+     "key": "Nationwide",
+     "label": "Nationwide companies in six industries",
+     "companies": 396,
+     "most_coverage": "ListMiner",
+     "most_coverage_tools": [
+      "ListMiner"
+     ],
+     "most_coverage_percent": 75.3,
+     "listminer_percent": 75.3,
+     "listminer_place": 1
+    },
+    {
+     "key": "Large",
+     "label": "Companies over 1,000 staff",
+     "companies": 204,
+     "most_coverage": "Fiber AI",
+     "most_coverage_tools": [
+      "Fiber AI"
+     ],
+     "most_coverage_percent": 83.3,
+     "listminer_percent": 81.9,
+     "listminer_place": 3
+    }
+   ],
+   "rows": [
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "coverage_percent": [
+      50.5,
+      75.3,
+      81.9
+     ]
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "coverage_percent": [
+      54.3,
+      72.5,
+      78.4
+     ]
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "coverage_percent": [
+      35.5,
+      66.7,
+      72.5
+     ]
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "coverage_percent": [
+      32.0,
+      63.6,
+      83.3
+     ]
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "coverage_percent": [
+      31.3,
+      63.6,
+      82.8
+     ]
+    },
+    {
+     "tool": "Apollo",
+     "our_product": false,
+     "coverage_percent": [
+      38.0,
+      62.9,
+      71.3
+     ]
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "coverage_percent": [
+      32.5,
+      63.9,
+      74.0
+     ]
+    },
+    {
+     "tool": "Lusha",
+     "our_product": false,
+     "coverage_percent": [
+      28.8,
+      61.9,
+      70.6
+     ]
+    },
+    {
+     "tool": "Wiza",
+     "our_product": false,
+     "coverage_percent": [
+      32.5,
+      54.8,
+      70.1
+     ]
+    },
+    {
+     "tool": "Leadsforge",
+     "our_product": false,
+     "coverage_percent": [
+      35.0,
+      61.6,
+      50.5
+     ]
+    },
+    {
+     "tool": "Data Legion",
+     "our_product": false,
+     "coverage_percent": [
+      33.8,
+      58.8,
+      54.4
+     ]
+    },
+    {
+     "tool": "ContactOut",
+     "our_product": false,
+     "coverage_percent": [
+      31.0,
+      60.9,
+      54.4
+     ]
+    },
+    {
+     "tool": "Findymail",
+     "our_product": false,
+     "coverage_percent": [
+      28.8,
+      59.8,
+      49.5
+     ]
+    },
+    {
+     "tool": "QuickEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      31.3,
+      48.7,
+      63.7
+     ]
+    },
+    {
+     "tool": "AI Ark",
+     "our_product": false,
+     "coverage_percent": [
+      31.0,
+      53.0,
+      37.7
+     ]
+    },
+    {
+     "tool": "Dropleads",
+     "our_product": false,
+     "coverage_percent": [
+      27.8,
+      48.0,
+      50.0
+     ]
+    },
+    {
+     "tool": "LeadMagic",
+     "our_product": false,
+     "coverage_percent": [
+      27.8,
+      54.8,
+      36.3
+     ]
+    },
+    {
+     "tool": "Icypeas",
+     "our_product": false,
+     "coverage_percent": [
+      29.0,
+      47.2,
+      47.1
+     ]
+    },
+    {
+     "tool": "Prospeo",
+     "our_product": false,
+     "coverage_percent": [
+      30.3,
+      49.2,
+      40.2
+     ]
+    },
+    {
+     "tool": "Blitz",
+     "our_product": false,
+     "coverage_percent": [
+      24.0,
+      50.5,
+      48.5
+     ]
+    },
+    {
+     "tool": "Hunter",
+     "our_product": false,
+     "coverage_percent": [
+      22.5,
+      44.4,
+      50.0
+     ]
+    },
+    {
+     "tool": "GetLeads",
+     "our_product": false,
+     "coverage_percent": [
+      25.5,
+      47.0,
+      23.5
+     ]
+    },
+    {
+     "tool": "Forager",
+     "our_product": false,
+     "coverage_percent": [
+      25.0,
+      45.2,
+      21.1
+     ]
+    },
+    {
+     "tool": "Crawl4AI",
+     "our_product": false,
+     "coverage_percent": [
+      22.8,
+      36.4,
+      42.6
+     ]
+    },
+    {
+     "tool": "LocalPipe",
+     "our_product": false,
+     "coverage_percent": [
+      22.0,
+      39.4,
+      24.0
+     ]
+    },
+    {
+     "tool": "LeadOcean",
+     "our_product": false,
+     "coverage_percent": [
+      27.8,
+      36.4,
+      10.3
+     ]
+    },
+    {
+     "tool": "CompanyEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      20.3,
+      33.8,
+      27.0
+     ]
+    }
+   ]
+  },
+  "sales": {
+   "columns": [
+    {
+     "key": "Local",
+     "label": "Local businesses",
+     "companies": 45,
+     "most_coverage": "Descovo and Fiber AI",
+     "most_coverage_tools": [
+      "Descovo",
+      "Fiber AI"
+     ],
+     "most_coverage_percent": 40.0,
+     "listminer_percent": 33.3,
+     "listminer_place": 4
+    },
+    {
+     "key": "Nationwide",
+     "label": "Nationwide companies in six industries",
+     "companies": 157,
+     "most_coverage": "Lusha",
+     "most_coverage_tools": [
+      "Lusha"
+     ],
+     "most_coverage_percent": 50.3,
+     "listminer_percent": 47.8,
+     "listminer_place": 2
+    },
+    {
+     "key": "Large",
+     "label": "Companies over 1,000 staff",
+     "companies": 198,
+     "most_coverage": "Lusha",
+     "most_coverage_tools": [
+      "Lusha"
+     ],
+     "most_coverage_percent": 82.3,
+     "listminer_percent": 81.3,
+     "listminer_place": 2
+    }
+   ],
+   "rows": [
+    {
+     "tool": "Lusha",
+     "our_product": false,
+     "coverage_percent": [
+      35.6,
+      50.3,
+      82.3
+     ]
+    },
+    {
+     "tool": "ListMiner",
+     "our_product": true,
+     "coverage_percent": [
+      33.3,
+      47.8,
+      81.3
+     ]
+    },
+    {
+     "tool": "Fiber AI",
+     "our_product": false,
+     "coverage_percent": [
+      40.0,
+      47.8,
+      79.8
+     ]
+    },
+    {
+     "tool": "Descovo",
+     "our_product": false,
+     "coverage_percent": [
+      40.0,
+      47.1,
+      79.3
+     ]
+    },
+    {
+     "tool": "Surfe",
+     "our_product": false,
+     "coverage_percent": [
+      28.9,
+      44.6,
+      70.7
+     ]
+    },
+    {
+     "tool": "Clay people search",
+     "our_product": false,
+     "coverage_percent": [
+      33.3,
+      45.2,
+      62.6
+     ]
+    },
+    {
+     "tool": "Data Legion",
+     "our_product": false,
+     "coverage_percent": [
+      28.9,
+      41.4,
+      66.7
+     ]
+    },
+    {
+     "tool": "Apollo",
+     "our_product": false,
+     "coverage_percent": [
+      33.3,
+      42.7,
+      68.5
+     ]
+    },
+    {
+     "tool": "Leadsforge",
+     "our_product": false,
+     "coverage_percent": [
+      26.7,
+      41.4,
+      62.1
+     ]
+    },
+    {
+     "tool": "ContactOut",
+     "our_product": false,
+     "coverage_percent": [
+      26.7,
+      38.2,
+      64.1
+     ]
+    },
+    {
+     "tool": "AI Ark",
+     "our_product": false,
+     "coverage_percent": [
+      15.6,
+      38.9,
+      63.6
+     ]
+    },
+    {
+     "tool": "QuickEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      17.8,
+      32.5,
+      64.6
+     ]
+    },
+    {
+     "tool": "Prospeo",
+     "our_product": false,
+     "coverage_percent": [
+      17.8,
+      33.1,
+      63.1
+     ]
+    },
+    {
+     "tool": "Blitz",
+     "our_product": false,
+     "coverage_percent": [
+      20.0,
+      36.3,
+      59.6
+     ]
+    },
+    {
+     "tool": "Wiza",
+     "our_product": false,
+     "coverage_percent": [
+      15.6,
+      29.9,
+      65.2
+     ]
+    },
+    {
+     "tool": "Hunter",
+     "our_product": false,
+     "coverage_percent": [
+      6.7,
+      26.1,
+      63.6
+     ]
+    },
+    {
+     "tool": "Findymail",
+     "our_product": false,
+     "coverage_percent": [
+      33.3,
+      41.4,
+      42.9
+     ]
+    },
+    {
+     "tool": "Openmart",
+     "our_product": false,
+     "coverage_percent": [
+      31.1,
+      33.1,
+      47.5
+     ]
+    },
+    {
+     "tool": "LeadMagic",
+     "our_product": false,
+     "coverage_percent": [
+      17.8,
+      29.3,
+      52.5
+     ]
+    },
+    {
+     "tool": "Crawl4AI",
+     "our_product": false,
+     "coverage_percent": [
+      13.3,
+      28.0,
+      54.0
+     ]
+    },
+    {
+     "tool": "Dropleads",
+     "our_product": false,
+     "coverage_percent": [
+      15.6,
+      27.4,
+      51.5
+     ]
+    },
+    {
+     "tool": "Forager",
+     "our_product": false,
+     "coverage_percent": [
+      13.3,
+      29.9,
+      45.5
+     ]
+    },
+    {
+     "tool": "Icypeas",
+     "our_product": false,
+     "coverage_percent": [
+      22.2,
+      28.0,
+      41.4
+     ]
+    },
+    {
+     "tool": "GetLeads",
+     "our_product": false,
+     "coverage_percent": [
+      17.8,
+      31.2,
+      38.4
+     ]
+    },
+    {
+     "tool": "CompanyEnrich",
+     "our_product": false,
+     "coverage_percent": [
+      15.6,
+      29.9,
+      37.4
+     ]
+    },
+    {
+     "tool": "LeadOcean",
+     "our_product": false,
+     "coverage_percent": [
+      20.0,
+      29.3,
+      36.4
+     ]
+    },
+    {
+     "tool": "LocalPipe",
+     "our_product": false,
+     "coverage_percent": [
+      0.0,
+      1.9,
+      4.0
+     ]
+    }
+   ]
+  }
+ },
+ "tools_without_an_email_score": [
+  {
+   "tool": "Ocean.io",
+   "website": "https://www.ocean.io/pricing",
+   "companies_searched": 1000,
+   "right_person_named": 537,
+   "percent": 53.7,
+   "why_no_email_score": "its email lookup needs an Ocean.io account of our own, which we did not have; the reseller we used for its search does not cover it",
+   "most_it_could_have_scored": {
+    "what": "Its coverage if every person it named had a working email. Its real coverage could not be higher.",
+    "owners_percent": 58.4,
+    "sales_percent": 51.8,
+    "combined_percent": 55.1
+   }
+  },
+  {
+   "tool": "Crustdata",
+   "website": "https://crustdata.com/pricing",
+   "companies_searched": 1000,
+   "right_person_named": 608,
+   "percent": 60.8,
+   "why_no_email_score": "its email lookup costs about $0.60 a person; left out for cost",
+   "most_it_could_have_scored": {
+    "what": "Its coverage if every person it named had a working email. Its real coverage could not be higher.",
+    "owners_percent": 65.9,
+    "sales_percent": 60.3,
+    "combined_percent": 63.1
+   }
+  }
+ ],
+ "footnotes": [
+  {
+   "number": 1,
+   "tools": [
+    "Apollo"
+   ],
+   "text": "Apollo is scored only on the companies we didn’t get from Apollo: 932 for owners and 332 for sales and marketing."
+  },
+  {
+   "number": 2,
+   "tools": [
+    "Openmart"
+   ],
+   "text": "Openmart’s owners search and its emails for owners were run through Clay, where its search takes no job titles. Its sales and marketing search was run on Openmart’s own API, which does take them. To compare the two routes we also ran 620 of the owner companies, picked at random, on Openmart’s own API with our job titles. It reached 397 of them there and 413 through Clay. The ranking shows the Clay result for all 1,000 companies."
+  },
+  {
+   "number": 3,
+   "tools": [
+    "Surfe"
+   ],
+   "text": "Surfe’s emails were bought through Clay."
+  },
+  {
+   "number": 4,
+   "tools": [
+    "Clay people search"
+   ],
+   "text": "Clay’s people search has no emails of its own. Its emails are from Findymail, priced here in Clay’s own credits."
+  },
+  {
+   "number": 5,
+   "tools": [
+    "LocalPipe"
+   ],
+   "text": "LocalPipe returns one person per search, so it was searched once per job title until it had named 3 people."
+  },
+  {
+   "number": null,
+   "tools": [],
+   "text": "Cost: each tool’s own list price on December 19, 2026, for the cheapest plan you can buy without talking to sales that covers that many companies in a month. “Not listed” means there is no such plan or its price isn’t published."
+  }
+ ],
+ "how_we_tested": [
+  {
+   "heading": "One run each",
+   "text": "Every tool, ListMiner included, had one run, on companies picked before any tool was called. Openmart is the one exception: see its note."
+  },
+  {
+   "heading": "Companies",
+   "text": "1,000 US companies from Google Maps, Google Search and Apollo: 400 local businesses, 396 nationwide companies in six industries, and 204 with over 1,000 staff. The sales and marketing search used 400 of them, 100 from each size band above 50 staff."
+  },
+  {
+   "heading": "Which 3 people",
+   "text": "The first 3 people in the order the tool’s API returned them, after dropping job titles with words we ruled out, like “assistant”. We didn’t re-sort anyone’s list. Some tools were asked for 3 people and some for 10, and a tool asked for 10 has spares when a title is dropped. In the owners search that added 91 companies for Lusha, 57 for Surfe and 29 for Hunter. ListMiner gained none. Forager and CompanyEnrich were asked for 3 and had a ruled-out title among them at 299 and 227 companies, so they had the most to gain from being asked for more."
+  },
+  {
+   "heading": "Checking names",
+   "text": "An AI model read live LinkedIn profiles, company websites and Google without knowing which tool gave the name. Anyone can write “Owner” of a large company on LinkedIn, so a profile like that counts only when the tool gave a work email for the person and it doesn’t bounce. Reading answers by hand, we found profiles that LinkedIn had linked to the wrong company page being accepted. We fixed that for every tool before scoring."
+  },
+  {
+   "heading": "Emails",
+   "text": "Each tool’s own email for its own right people. Where a tool gives emails with its search answer, we used those. Where its email lookup is a separate call, we looked up one person per company at a time until one worked. BounceBan checked every email; “deliverable” and “risky” count as working."
+  },
+  {
+   "heading": "Our own mistakes",
+   "text": "On December 19 we found errors in our own code that had left some email lookups unsent or sent with the wrong details. We sent them again for every tool. In the owners search that moved 23 of the 27 tools up, by 1 to 12 companies each. ListMiner moved up by 1."
+  },
+  {
+   "heading": "Company emails",
+   "text": "ListMiner, Hunter, Icypeas and QuickEnrich return emails they read on the company’s website. Openmart and LocalPipe each have a company email lookup, which we ran on our own accounts. BounceBan checked all of them. To see whether an email is really on the website, we searched Google for it on the company’s domain and read the homepage, the contact, about and team pages, and the pages Google pointed to. For every email still not found, we crawled the company’s own site, up to 250 pages plus its sitemap and scripts, and looked for the email as text, in email links, and behind Cloudflare’s email protection. “Found” means the address is somewhere in the site’s pages or code; it doesn’t prove the address is the right one to write to."
+  },
+  {
+   "heading": "Cost",
+   "text": "At each tool’s own list price, read on its pricing page on December 19, 2026. We counted what each tool bills on in our run (people returned, emails found) and multiplied it by 100 for the larger volume. The sales and marketing search ran on 400 companies, so its usage is scaled to 1,000. The cost is the cheapest plan, or plan plus top-up, that covers the month, at full price even when credits are left over. Plans sold as “unlimited” have limits, and we used the stated limit."
+  },
+  {
+   "heading": "Left out",
+   "text": "People Data Labs was left out for cost. Two tools were searched but have no email score: Ocean.io (its email lookup needs an Ocean.io account of our own, which we did not have; the reseller we used for its search does not cover it); Crustdata (its email lookup costs about $0.60 a person; left out for cost). If every person they named had a working email, Crustdata would have 63.1% and Ocean.io would have 55.1% in the combined ranking, against 64.7% for ListMiner, so neither could have been first."
+  },
+  {
+   "heading": "Who made this",
+   "text": "We make ListMiner, one of the tools ranked here. We ran it once, through its public API, like any customer would, with no changes to it during the test. One of its requests dropped and was sent again, so up to 25 companies may have been processed twice on its side; we only ever saw one answer per company."
+  },
+  {
+   "heading": "When we tested",
+   "text": "December 18 and 19, 2026. Ocean.io’s account ran out of capacity on the 18th, so 78 of its companies were searched after midnight UTC. Forager answered 10 of its email lookups only on December 19, after its run had ended (7 for owners, 3 for sales and marketing). They are counted, and added 2 companies to its owners score."
+  }
+ ],
+ "keep_in_mind": [
+  "We make ListMiner. We chose the job titles and the mix of companies, and 40% of the companies are local businesses.",
+  "Every tool ran once, so a gap of a few points can be luck. For owners, ListMiner and Openmart can’t be told apart. For sales and marketing leaders, Lusha, ListMiner, Fiber AI and Descovo can’t be told apart.",
+  "ListMiner charges per result, so it costs little for 1,000 companies. For 100,000 companies, 9 tools cost less, most of them on flat plans: Blitz, QuickEnrich, Crawl4AI, Icypeas, GetLeads, LeadOcean, LeadMagic, Findymail and AI Ark.",
+  "ListMiner’s price here is its public beta price.",
+  "The company email table is ranked by emails we found on the company’s own website, which is where ListMiner reads them. At the top of it, ListMiner and Hunter can’t be told apart. Openmart found the most working company emails from any source.",
+  "Tools asked for 10 people had spares when a job title was ruled out, and tools asked for 3 did not. See spare_people for each tool.",
+  "Openmart’s owners search and its emails for owners were run through Clay, where its search takes no job titles. Its sales and marketing search was run on Openmart’s own API, which does take them. To compare the two routes we also ran 620 of the owner companies, picked at random, on Openmart’s own API with our job titles. It reached 397 of them there and 413 through Clay. The ranking shows the Clay result for all 1,000 companies."
+ ],
+ "changes_from_the_rules": {
+  "what": "The rules were written before any tool was called (docs/rerun-rules.md). This is where the run did not follow them.",
+  "changes": [
+   "LocalPipe was listed as left out, because its owner had closed our account. Its owner let us back in during the test, so it was added on December 19.",
+   "The rules said one run for every tool. Openmart was searched a second way (see its footnote), and on December 19 we sent some email lookups again for every tool after finding errors in our own code.",
+   "The rules said cost would be the cheapest plan that covers this run. We show the cost for 1,000 and for 100,000 companies instead, by the same rule.",
+   "The rules said the company email table would count any working email a tool gave. We then checked every company email against the company’s website, and the table is ranked by the ones we found there. The first count is in website-emails.csv.",
+   "The rules promised a second score, with the 3 people picked by our own title list. It is in owners-ranking.csv and sales-ranking.csv as “reached, ranked pick”, and not on the page.",
+   "The rules had every tool scored. Ocean.io and Crustdata have no email score (see “Left out”)."
+  ]
+ },
+ "openmart_two_routes": {
+  "search": "owners",
+  "companies": 620,
+  "how_the_companies_were_picked": "at random",
+  "people_returned_by_its_own_api": 788,
+  "emails_returned_by_its_own_api": 644,
+  "reached_on_its_own_api": 397,
+  "reached_through_clay": 413,
+  "percent_on_its_own_api": 64.0,
+  "percent_through_clay": 66.6,
+  "only_on_its_own_api": 36,
+  "only_through_clay": 52,
+  "chance_gap_is_luck": 0.109,
+  "by_group": {
+   "Large": {
+    "companies": 121,
+    "reached_on_its_own_api": 88,
+    "reached_through_clay": 93
+   },
+   "Local": {
+    "companies": 242,
+    "reached_on_its_own_api": 130,
+    "reached_through_clay": 129
+   },
+   "Nationwide": {
+    "companies": 257,
+    "reached_on_its_own_api": 179,
+    "reached_through_clay": 191
+   }
+  }
+ },
+ "spare_people": {
+  "what": "Some tools were asked for 3 people per company and some for 10. A tool asked for 10 has spare people: when one of its first 3 has a job title we ruled out, the next person takes the place. A tool asked for 3 has none.",
+  "owners": [
+   {
+    "tool": "Lusha",
+    "companies_gained_from_spare_people": 91,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 323,
+    "companies_where_it_returned_more_than_3_people": 379,
+    "most_people_returned_for_one_company": 20
+   },
+   {
+    "tool": "Surfe",
+    "companies_gained_from_spare_people": 57,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 326,
+    "companies_where_it_returned_more_than_3_people": 440,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "Hunter",
+    "companies_gained_from_spare_people": 29,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 274,
+    "companies_where_it_returned_more_than_3_people": 271,
+    "most_people_returned_for_one_company": 13
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_gained_from_spare_people": 22,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 248,
+    "companies_where_it_returned_more_than_3_people": 323,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_gained_from_spare_people": 22,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 183,
+    "companies_where_it_returned_more_than_3_people": 589,
+    "most_people_returned_for_one_company": 9
+   },
+   {
+    "tool": "Apollo",
+    "companies_gained_from_spare_people": 9,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 142,
+    "companies_where_it_returned_more_than_3_people": 283,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "GetLeads",
+    "companies_gained_from_spare_people": 6,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 182,
+    "companies_where_it_returned_more_than_3_people": 509,
+    "most_people_returned_for_one_company": 20
+   },
+   {
+    "tool": "LeadMagic",
+    "companies_gained_from_spare_people": 5,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 77,
+    "companies_where_it_returned_more_than_3_people": 335,
+    "most_people_returned_for_one_company": 11
+   },
+   {
+    "tool": "Forager",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 299,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 227,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Findymail",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 67,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Openmart",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 23,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Clay people search",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 17,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "AI Ark",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 10,
+    "companies_where_it_returned_more_than_3_people": 39,
+    "most_people_returned_for_one_company": 6
+   },
+   {
+    "tool": "Icypeas",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 9,
+    "companies_where_it_returned_more_than_3_people": 48,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 9,
+    "companies_where_it_returned_more_than_3_people": 352,
+    "most_people_returned_for_one_company": 12
+   },
+   {
+    "tool": "Wiza",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 9,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "ContactOut",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 6,
+    "companies_where_it_returned_more_than_3_people": 35,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Dropleads",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 4,
+    "companies_where_it_returned_more_than_3_people": 49,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "ListMiner",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 4,
+    "companies_where_it_returned_more_than_3_people": 191,
+    "most_people_returned_for_one_company": 18
+   },
+   {
+    "tool": "Descovo",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Blitz",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 2,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 2,
+    "companies_where_it_returned_more_than_3_people": 59,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Prospeo",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 2,
+    "companies_where_it_returned_more_than_3_people": 356,
+    "most_people_returned_for_one_company": 27
+   },
+   {
+    "tool": "Data Legion",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 0,
+    "companies_where_it_returned_more_than_3_people": 23,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 0,
+    "companies_where_it_returned_more_than_3_people": 6,
+    "most_people_returned_for_one_company": 5
+   }
+  ],
+  "sales": [
+   {
+    "tool": "LeadMagic",
+    "companies_gained_from_spare_people": 5,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 21,
+    "companies_where_it_returned_more_than_3_people": 140,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_gained_from_spare_people": 4,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 20,
+    "companies_where_it_returned_more_than_3_people": 188,
+    "most_people_returned_for_one_company": 9
+   },
+   {
+    "tool": "Apollo",
+    "companies_gained_from_spare_people": 2,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 19,
+    "companies_where_it_returned_more_than_3_people": 126,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "Lusha",
+    "companies_gained_from_spare_people": 2,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 13,
+    "companies_where_it_returned_more_than_3_people": 182,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_gained_from_spare_people": 1,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 28,
+    "companies_where_it_returned_more_than_3_people": 171,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "GetLeads",
+    "companies_gained_from_spare_people": 1,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 21,
+    "companies_where_it_returned_more_than_3_people": 188,
+    "most_people_returned_for_one_company": 11
+   },
+   {
+    "tool": "Surfe",
+    "companies_gained_from_spare_people": 1,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 18,
+    "companies_where_it_returned_more_than_3_people": 172,
+    "most_people_returned_for_one_company": 10
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_gained_from_spare_people": 1,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 5,
+    "companies_where_it_returned_more_than_3_people": 8,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_gained_from_spare_people": 1,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 148,
+    "most_people_returned_for_one_company": 12
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 29,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Findymail",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 17,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Forager",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 16,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Hunter",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 10,
+    "companies_where_it_returned_more_than_3_people": 105,
+    "most_people_returned_for_one_company": 12
+   },
+   {
+    "tool": "Descovo",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 6,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 6,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Clay people search",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 6,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Openmart",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 5,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "AI Ark",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 4,
+    "companies_where_it_returned_more_than_3_people": 7,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Blitz",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "ContactOut",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 5,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Dropleads",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 9,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Wiza",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "ListMiner",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 3,
+    "companies_where_it_returned_more_than_3_people": 35,
+    "most_people_returned_for_one_company": 6
+   },
+   {
+    "tool": "Icypeas",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 2,
+    "companies_where_it_returned_more_than_3_people": 7,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "Data Legion",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 0,
+    "companies_where_it_returned_more_than_3_people": 4,
+    "most_people_returned_for_one_company": 5
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 0,
+    "companies_where_it_returned_more_than_3_people": 0,
+    "most_people_returned_for_one_company": 3
+   },
+   {
+    "tool": "Prospeo",
+    "companies_gained_from_spare_people": 0,
+    "companies_where_one_of_its_first_3_had_a_ruled_out_title": 0,
+    "companies_where_it_returned_more_than_3_people": 104,
+    "most_people_returned_for_one_company": 25
+   }
+  ]
+ },
+ "our_lookup_fixes": {
+  "what": "On December 19 we found errors in our own code that had left some email lookups unsent or sent with the wrong details. We sent them again for every tool. These are the companies each tool reached before and after. Where a tool answered some lookups late, that part of the change is shown apart.",
+  "owners": [
+   {
+    "tool": "ListMiner",
+    "companies_reached_before": 666,
+    "companies_reached_now": 667,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Openmart",
+    "companies_reached_before": 664,
+    "companies_reached_now": 664,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Surfe",
+    "companies_reached_before": 542,
+    "companies_reached_now": 554,
+    "change": 12,
+    "change_from_our_lookup_fixes": 12,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_reached_before": 547,
+    "companies_reached_now": 550,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Descovo",
+    "companies_reached_before": 543,
+    "companies_reached_now": 546,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Apollo",
+    "companies_reached_before": 490,
+    "companies_reached_now": 498,
+    "change": 8,
+    "change_from_our_lookup_fixes": 8,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Clay people search",
+    "companies_reached_before": 534,
+    "companies_reached_now": 534,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Lusha",
+    "companies_reached_before": 494,
+    "companies_reached_now": 504,
+    "change": 10,
+    "change_from_our_lookup_fixes": 10,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Wiza",
+    "companies_reached_before": 484,
+    "companies_reached_now": 490,
+    "change": 6,
+    "change_from_our_lookup_fixes": 6,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_reached_before": 487,
+    "companies_reached_now": 487,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Data Legion",
+    "companies_reached_before": 478,
+    "companies_reached_now": 479,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "ContactOut",
+    "companies_reached_before": 474,
+    "companies_reached_now": 476,
+    "change": 2,
+    "change_from_our_lookup_fixes": 2,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Findymail",
+    "companies_reached_before": 452,
+    "companies_reached_now": 453,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_reached_before": 445,
+    "companies_reached_now": 448,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "AI Ark",
+    "companies_reached_before": 407,
+    "companies_reached_now": 411,
+    "change": 4,
+    "change_from_our_lookup_fixes": 4,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Dropleads",
+    "companies_reached_before": 396,
+    "companies_reached_now": 403,
+    "change": 7,
+    "change_from_our_lookup_fixes": 7,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LeadMagic",
+    "companies_reached_before": 395,
+    "companies_reached_now": 402,
+    "change": 7,
+    "change_from_our_lookup_fixes": 7,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Icypeas",
+    "companies_reached_before": 396,
+    "companies_reached_now": 399,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Prospeo",
+    "companies_reached_before": 393,
+    "companies_reached_now": 398,
+    "change": 5,
+    "change_from_our_lookup_fixes": 5,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Blitz",
+    "companies_reached_before": 394,
+    "companies_reached_now": 395,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Hunter",
+    "companies_reached_before": 365,
+    "companies_reached_now": 368,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "GetLeads",
+    "companies_reached_before": 333,
+    "companies_reached_now": 336,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Forager",
+    "companies_reached_before": 319,
+    "companies_reached_now": 322,
+    "change": 3,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 2
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_reached_before": 319,
+    "companies_reached_now": 322,
+    "change": 3,
+    "change_from_our_lookup_fixes": 3,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_reached_before": 288,
+    "companies_reached_now": 293,
+    "change": 5,
+    "change_from_our_lookup_fixes": 5,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_reached_before": 269,
+    "companies_reached_now": 276,
+    "change": 7,
+    "change_from_our_lookup_fixes": 7,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_reached_before": 270,
+    "companies_reached_now": 270,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   }
+  ],
+  "sales": [
+   {
+    "tool": "Lusha",
+    "companies_reached_before": 256,
+    "companies_reached_now": 258,
+    "change": 2,
+    "change_from_our_lookup_fixes": 2,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "ListMiner",
+    "companies_reached_before": 251,
+    "companies_reached_now": 251,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Fiber AI",
+    "companies_reached_before": 251,
+    "companies_reached_now": 251,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Descovo",
+    "companies_reached_before": 249,
+    "companies_reached_now": 249,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Surfe",
+    "companies_reached_before": 221,
+    "companies_reached_now": 223,
+    "change": 2,
+    "change_from_our_lookup_fixes": 2,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Clay people search",
+    "companies_reached_before": 210,
+    "companies_reached_now": 210,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Data Legion",
+    "companies_reached_before": 209,
+    "companies_reached_now": 210,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Apollo",
+    "companies_reached_before": 170,
+    "companies_reached_now": 171,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Leadsforge",
+    "companies_reached_before": 200,
+    "companies_reached_now": 200,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "ContactOut",
+    "companies_reached_before": 199,
+    "companies_reached_now": 199,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "AI Ark",
+    "companies_reached_before": 193,
+    "companies_reached_now": 194,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "QuickEnrich",
+    "companies_reached_before": 187,
+    "companies_reached_now": 187,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Prospeo",
+    "companies_reached_before": 184,
+    "companies_reached_now": 185,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Blitz",
+    "companies_reached_before": 184,
+    "companies_reached_now": 184,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Wiza",
+    "companies_reached_before": 181,
+    "companies_reached_now": 183,
+    "change": 2,
+    "change_from_our_lookup_fixes": 2,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Hunter",
+    "companies_reached_before": 170,
+    "companies_reached_now": 170,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Findymail",
+    "companies_reached_before": 165,
+    "companies_reached_now": 165,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LeadMagic",
+    "companies_reached_before": 157,
+    "companies_reached_now": 158,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Crawl4AI",
+    "companies_reached_before": 157,
+    "companies_reached_now": 157,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Dropleads",
+    "companies_reached_before": 152,
+    "companies_reached_now": 152,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Forager",
+    "companies_reached_before": 142,
+    "companies_reached_now": 143,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "Icypeas",
+    "companies_reached_before": 135,
+    "companies_reached_now": 136,
+    "change": 1,
+    "change_from_our_lookup_fixes": 1,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "GetLeads",
+    "companies_reached_before": 133,
+    "companies_reached_now": 133,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "CompanyEnrich",
+    "companies_reached_before": 128,
+    "companies_reached_now": 128,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LeadOcean",
+    "companies_reached_before": 122,
+    "companies_reached_now": 127,
+    "change": 5,
+    "change_from_our_lookup_fixes": 5,
+    "change_from_lookups_the_tool_answered_late": 0
+   },
+   {
+    "tool": "LocalPipe",
+    "companies_reached_before": 11,
+    "companies_reached_now": 11,
+    "change": 0,
+    "change_from_our_lookup_fixes": 0,
+    "change_from_lookups_the_tool_answered_late": 0
+   }
+  ]
+ },
+ "lookups_answered_late": {
+  "Forager": {
+   "owners": {
+    "lookups": 7,
+    "with_an_email": 2,
+    "answered_on": "2026-12-19",
+    "companies_gained": 2
+   },
+   "sales": {
+    "lookups": 3,
+    "with_an_email": 0,
+    "answered_on": "2026-12-19",
+    "companies_gained": 0
+   }
+  }
+ }
+}

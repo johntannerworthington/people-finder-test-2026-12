@@ -1,0 +1,191 @@
+{
+ "ListMiner": {
+  "searched": 1000,
+  "reached": 667,
+  "percent": 66.7,
+  "reached_ranked_pick": 637,
+  "percent_ranked_pick": 63.7
+ },
+ "Openmart": {
+  "searched": 1000,
+  "reached": 664,
+  "percent": 66.4,
+  "reached_ranked_pick": 664,
+  "percent_ranked_pick": 66.4
+ },
+ "Surfe": {
+  "searched": 1000,
+  "reached": 554,
+  "percent": 55.4,
+  "reached_ranked_pick": 533,
+  "percent_ranked_pick": 53.3
+ },
+ "Fiber AI": {
+  "searched": 1000,
+  "reached": 550,
+  "percent": 55.0,
+  "reached_ranked_pick": 550,
+  "percent_ranked_pick": 55.0
+ },
+ "Descovo": {
+  "searched": 1000,
+  "reached": 546,
+  "percent": 54.6,
+  "reached_ranked_pick": 546,
+  "percent_ranked_pick": 54.6
+ },
+ "Apollo": {
+  "searched": 932,
+  "reached": 498,
+  "percent": 53.4,
+  "reached_ranked_pick": 454,
+  "percent_ranked_pick": 48.7
+ },
+ "Clay people search": {
+  "searched": 1000,
+  "reached": 534,
+  "percent": 53.4,
+  "reached_ranked_pick": 534,
+  "percent_ranked_pick": 53.4
+ },
+ "Lusha": {
+  "searched": 1000,
+  "reached": 504,
+  "percent": 50.4,
+  "reached_ranked_pick": 492,
+  "percent_ranked_pick": 49.2
+ },
+ "Wiza": {
+  "searched": 1000,
+  "reached": 490,
+  "percent": 49.0,
+  "reached_ranked_pick": 490,
+  "percent_ranked_pick": 49.0
+ },
+ "Leadsforge": {
+  "searched": 1000,
+  "reached": 487,
+  "percent": 48.7,
+  "reached_ranked_pick": 480,
+  "percent_ranked_pick": 48.0
+ },
+ "Data Legion": {
+  "searched": 1000,
+  "reached": 479,
+  "percent": 47.9,
+  "reached_ranked_pick": 478,
+  "percent_ranked_pick": 47.8
+ },
+ "ContactOut": {
+  "searched": 1000,
+  "reached": 476,
+  "percent": 47.6,
+  "reached_ranked_pick": 472,
+  "percent_ranked_pick": 47.2
+ },
+ "Findymail": {
+  "searched": 1000,
+  "reached": 453,
+  "percent": 45.3,
+  "reached_ranked_pick": 453,
+  "percent_ranked_pick": 45.3
+ },
+ "QuickEnrich": {
+  "searched": 1000,
+  "reached": 448,
+  "percent": 44.8,
+  "reached_ranked_pick": 388,
+  "percent_ranked_pick": 38.8
+ },
+ "AI Ark": {
+  "searched": 1000,
+  "reached": 411,
+  "percent": 41.1,
+  "reached_ranked_pick": 408,
+  "percent_ranked_pick": 40.8
+ },
+ "Dropleads": {
+  "searched": 1000,
+  "reached": 403,
+  "percent": 40.3,
+  "reached_ranked_pick": 393,
+  "percent_ranked_pick": 39.3
+ },
+ "LeadMagic": {
+  "searched": 1000,
+  "reached": 402,
+  "percent": 40.2,
+  "reached_ranked_pick": 375,
+  "percent_ranked_pick": 37.5
+ },
+ "Icypeas": {
+  "searched": 1000,
+  "reached": 399,
+  "percent": 39.9,
+  "reached_ranked_pick": 396,
+  "percent_ranked_pick": 39.6
+ },
+ "Prospeo": {
+  "searched": 1000,
+  "reached": 398,
+  "percent": 39.8,
+  "reached_ranked_pick": 396,
+  "percent_ranked_pick": 39.6
+ },
+ "Blitz": {
+  "searched": 1000,
+  "reached": 395,
+  "percent": 39.5,
+  "reached_ranked_pick": 395,
+  "percent_ranked_pick": 39.5
+ },
+ "Hunter": {
+  "searched": 1000,
+  "reached": 368,
+  "percent": 36.8,
+  "reached_ranked_pick": 368,
+  "percent_ranked_pick": 36.8
+ },
+ "GetLeads": {
+  "searched": 1000,
+  "reached": 336,
+  "percent": 33.6,
+  "reached_ranked_pick": 303,
+  "percent_ranked_pick": 30.3
+ },
+ "Forager": {
+  "searched": 1000,
+  "reached": 322,
+  "percent": 32.2,
+  "reached_ranked_pick": 322,
+  "percent_ranked_pick": 32.2
+ },
+ "Crawl4AI": {
+  "searched": 1000,
+  "reached": 322,
+  "percent": 32.2,
+  "reached_ranked_pick": 313,
+  "percent_ranked_pick": 31.3
+ },
+ "LocalPipe": {
+  "searched": 1000,
+  "reached": 293,
+  "percent": 29.3,
+  "reached_ranked_pick": 293,
+  "percent_ranked_pick": 29.3
+ },
+ "LeadOcean": {
+  "searched": 1000,
+  "reached": 276,
+  "percent": 27.6,
+  "reached_ranked_pick": 313,
+  "percent_ranked_pick": 31.3
+ },
+ "CompanyEnrich": {
+  "searched": 1000,
+  "reached": 270,
+  "percent": 27.0,
+  "reached_ranked_pick": 270,
+  "percent_ranked_pick": 27.0
+ }
+}

@@ -1,0 +1,7 @@
+tool,"cheapest plan that covers 1,000 companies","price for one month, USD",how sure,pricing page,note,read on
+ListMiner,"Pay per result, no plan",13.63,sure,https://listminer.com/,$0.01 per email found on the website,2026-12-19
+Hunter,Growth,149,about,https://hunter.io/pricing,"1 credit per email found; Starter has 2,000 credits, Growth 10,000",2026-12-19
+Icypeas,Basic,19,sure,https://www.icypeas.com/pricing,"1,000 credits; 1 credit per company with emails found",2026-12-19
+QuickEnrich,Starter,29,about,https://quickenrich.io/pricing,The website email comes back with its people search,2026-12-19
+Openmart,Starter,149,about,https://www.openmart.com/pricing,"5,000 credits; its API charges 1 credit per company email delivered, nothing when none is found",2026-12-19
+LocalPipe,Starter,57,about,https://localpipe.io/pricing,"5,000 credits; 1 credit per business email found",2026-12-19
