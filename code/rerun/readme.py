@@ -90,6 +90,8 @@ You have a company's website and the job titles you want. Which tool gives you t
 
 **{A['say_wherever_a_ranking_is_shown']}** Its results are here beside everyone else's, including where it is not first.
 
+**Have a tool of your own?** The companies and job titles every tool was given, the title matches, and a script that scores your tool by the same steps are in this repo. See [Test your own tool](docs/test-your-own-tool.md).
+
 ## What we measured
 
 **Coverage** is {A['coverage_means'][0].lower() + A['coverage_means'][1:]}
@@ -187,6 +189,11 @@ A niche has 66 or 100 companies, so a gap of a few points inside one can be luck
 | `data/rerun/owners-notes.json`, `sales-notes.json` | Email lookups a tool answered late or never, and which Openmart route is in the ranking |
 | `data/rerun/tool-websites.csv` | Each tool's website |
 | `data/rerun/companies.csv` | The {A['companies']:,} companies, with niche, size and where each came from |
+| `data/rerun/owners-input.csv`, `sales-input.csv`, and the same two as `.json` | What every tool was given: each company with the job titles to search for and the words that rule a title out |
+| `data/rerun/owners-job-titles.csv`, `sales-job-titles.csv` | The job titles and ruled-out words for each niche |
+| `data/rerun/owners-title-matches.csv`, `sales-title-matches.csv` | The job titles the check judged, and whether each counted as a job we asked for |
+| `data/rerun/company-linkedin-pages.csv` | The LinkedIn pages the name check took as each company's own |
+| `docs/test-your-own-tool.md` | How to run a tool of your own on the same companies and score it by the same steps |
 """ + ("| `docs/rerun-rules.md` | The rules, written before any tool was called |\n" if RULES else '') + f"""| `AGENTS.md` | Where to find each number, for an AI agent writing about this test |
 | `code/` | The scripts |
 
@@ -197,8 +204,9 @@ The people each tool named, and their emails, are not in this repo. `website-ema
 - `code/build_list/` picked the companies.
 - `code/rerun/run/` called each tool, checked the names, and looked up and checked the emails. They are the scripts we ran. We took out a few comments and one file path that pointed outside the repo. They ran from a working folder three levels below the top of the repo. That folder holds the raw answers, so it is not here.
 - `code/rerun/` builds the tables in `data/rerun/`.
+- `code/your_tool/` runs and scores a tool of your own: `example_run.py` and `check.py`. They were written on December 23, 2026, after the test, from the scripts above. `docs/test-your-own-tool.md` says how to use them.
 
-Because the raw answers are not here, the tables cannot be rebuilt from the repo alone. To run the test yourself you need the keys named in `.env.example`, a Clay account for the tools we reached through Clay (our Clay workflow file is not included), and [Claude Code](https://claude.com/claude-code) signed in, because the name check asks it to read the evidence.
+Because the raw answers are not here, the tables cannot be rebuilt from the repo alone. To run the test yourself you need the keys named in `.env.example`, a Clay account for the tools we reached through Clay (our Clay workflow file is not included), and [Claude Code](https://claude.com/claude-code) signed in, because the name check asks it to read the evidence. To score one tool of your own you need less: see `docs/test-your-own-tool.md`.
 
 Each script says in its first lines what it does. The order was:
 
@@ -207,7 +215,7 @@ Each script says in its first lines what it does. The order was:
 3. Check each person without knowing which tool named them: `check/li2.py`, `persons_links.py`, `check/find.py`, `check/judge.py`, `check/title_ok.py`, `check/believable.py`, `check/status.py`.
 4. Get each tool's own email for its right people: `own_saved.py`, `own_find.py`, `own_direct.py`, `clay/run_own.py`, `own_findymail.py`.
 5. Check every email with BounceBan: `own_score.py`.
-6. Build the tables: `code/rerun/reach.py`, then `spares.py`, `pricing_usage.py`, `pricing.py`, the `web_*.py` scripts for company emails, and `site_data.py`.
+6. Build the tables: `code/rerun/reach.py`, then `spares.py`, `pricing_usage.py`, `pricing.py`, the `web_*.py` scripts for company emails, and `site_data.py`. `inputs.py` and `title_matches.py` write the input files and the title match files.
 
 `code/rerun/run/sales/` has the job titles and the title check for the sales and marketing search.
 

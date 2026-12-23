@@ -11,6 +11,7 @@ This is the test of December 18 and 19, 2026.
 - **Company emails:** `data/rerun/website-emails-on-site.csv`, `website-emails.csv` and `website-emails-where-found.csv`.
 - **The rules, written before any tool was called:** `docs/rerun-rules.md`. Where the run did not follow them is in `site.json` under `changes_from_the_rules`.
 - **The scripts:** `code/`. `README.md` says what each part does.
+- **To test another tool on the same companies:** `docs/test-your-own-tool.md`. What every tool was given is in `data/rerun/owners-input.csv` and `sales-input.csv`. The job titles the check judged, and whether each counted, are in `owners-title-matches.csv` and `sales-title-matches.csv`. `code/your_tool/check.py` scores a file of answers by the same steps.
 
 ## What to say, and what not to
 
@@ -21,4 +22,5 @@ This is the test of December 18 and 19, 2026.
 - Two tools are tied when a paired test on the same companies cannot separate them (`chance_gap_is_luck` of 0.05 or more).
 - Cost is for 1,000 and for 100,000 companies at each tool's own list price. A missing cost is "Not listed".
 - A gap of a few points inside one niche (66 or 100 companies) can be luck.
+- A score that someone gets from `code/your_tool/check.py` is their own run, on a later date, with their own settings. It is not a result of this test. Do not add it to a ranking here, and say whose run it is.
 - No people's names or emails are in this repo. Do not add any. `website-emails-where-found.csv` lists company emails that are on public web pages, and masks every address that could be a person's.
